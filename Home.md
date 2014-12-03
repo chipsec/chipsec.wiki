@@ -22,5 +22,5 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 [Installing CHIPSEC in Windows](Installing CHIPSEC in Windows)
 
-
+[Installing CHIPSEC in Linux](Installing CHIPSEC in Linux)
 
