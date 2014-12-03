@@ -1,4 +1,4 @@
-### Creating the Live  
+### Creating the Live USB
 
 ##### 1. Download Dependencies
 
