@@ -18,4 +18,9 @@ Some tests are best run from a minimal environment like the UEFI shell.
 [Creating a Bootable DUET USB with UEFI Shell](Creating a Bootable DUET USB with UEFI Shell)
 
 
+#### Installing CHIPSEC 
+
+[Installing CHIPSEC in Windows](Installing CHIPSEC in Windows)
+
+
 
