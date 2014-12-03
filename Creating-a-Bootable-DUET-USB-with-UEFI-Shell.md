@@ -1,34 +1,23 @@
-### Creating the Kali Live USB
+### Building a Bootable USB drive with UEFI Shell
 
-[Download Kali linux](https://www.kali.org/downloads/) and install to a USB 
+##### Download the [UDK from Tianocore](http://sourceforge.net/apps/mediawiki/tianocore/index.php?title=UDK2010)
 
-### Installing CHIPSEC
-
-##### Install the dependencies
-
-`apt-get install python python-devel gcc linux-headers-[version]-all`
-
-NOTE: Install the linux headers for the currently running version of the linux kernel. You can determine this with `uname -r`
-
-
-##### Copy CHIPSEC to the USB stick (or install git and `git clone https://github.com/chipsec/chipsec`)
+##### Follow the instructions in `DuetPkg/ReadMe.txt` to create a bootable USB with UEFI Shell (DUET)
 
 ### Installing CHIPSEC
 
-##### Build the Linux driver for running system
+##### Extract the contents of `__install__/UEFI/chipsec_uefi_[x64|i586|IA32].zip` to the USB drive, as appropriate.
 
-`cd source/drivers/linux`
+This will create a /efi/Tools directory with Python.efi and /efi/StdLib with subdirectories for dependencies.
 
-`make`
+##### Copy the contents of CHIPSEC (source/tool) to the USB drive.
 
-##### Load the CHIPSEC driver on running system
+##### Reboot to the USB drive (this will boot to UEFI shell).
 
-`cd source/drivers/linux`
+##### Run CHIPSEC in UEFI Shell:
 
-`sudo bash run.sh`
-
-##### Run CHIPSEC test modules on running system
+`fs0:`
 
 `cd source/tool`
 
-`sudo python chipsec_main.py`
+`python chipsec_main.py`
