@@ -14,7 +14,7 @@ Fedora image (such as [Fedora 20 LXDE 64-bit](http://download.fedoraproject.org/
 
 ##### 4. Update and install necessary packages:
 
-`#> yum install kernel kernel-devel python python-devel gcc`
+`#> yum install kernel kernel-devel python python-devel gcc nasm`
 
 NOTE: The liveusb-creator image may not boot to the latest version of the kernel. Ensure that the kernel headers for the version actually booted are installed in order to build the chipsec kernel module.
 
