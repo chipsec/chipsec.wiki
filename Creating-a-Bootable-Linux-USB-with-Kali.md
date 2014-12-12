@@ -6,7 +6,7 @@
 
 ##### Install the dependencies
 
-`apt-get install python python-devel gcc linux-headers-[version]-all`
+`apt-get install python python-devel gcc nasm linux-headers-[version]-all`
 
 NOTE: Install the linux headers for the currently running version of the linux kernel. You can determine this with `uname -r`
 
