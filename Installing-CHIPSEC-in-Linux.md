@@ -16,7 +16,7 @@ Creating a Live Linux image with CHIPSEC:
 3. Reboot to USB
 4. Update and install necessary packages
 
-   on Fedora: ```#> yum install kernel kernel-devel python python-devel gcc```
+   on Fedora: ```#> yum install kernel kernel-devel python python-devel gcc nasm```
 
    on Debian-based distros (eg. Ubuntu): ```#> apt-get isntall linux-headers-*-all python python-devel gcc```
 
