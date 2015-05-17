@@ -14,11 +14,11 @@ Fedora image (such as [Fedora 20 LXDE 64-bit](http://download.fedoraproject.org/
 
 ##### 4. Update and install necessary packages:
 
-`#> yum install kernel kernel-devel python python-devel gcc nasm`
+`#> yum install kernel kernel-devel-$(uname -r) python python-devel gcc git nasm`
 
-NOTE: The liveusb-creator image may not boot to the latest version of the kernel. Ensure that the kernel headers for the version actually booted are installed in order to build the chipsec kernel module.
+NOTE: When installing using a live image, it is difficult to actually update the kernel. Instead of doing this, you can simply install the kernel headers for the currently installed version. That is why the above command installs `kernel-devel-$(uname -r)`.
 
-##### 5. Copy CHIPSEC to the USB stick (or install git and `git clone https://github.com/chipsec/chipsec`)
+##### 5. Copy CHIPSEC to the USB stick (or `git clone https://github.com/chipsec/chipsec`)
 
 ### Installing CHIPSEC
 
