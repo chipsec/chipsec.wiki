@@ -14,7 +14,7 @@ Fedora image (such as [Fedora 20 LXDE 64-bit](http://download.fedoraproject.org/
 
 ##### 4. Update and install necessary packages:
 
-`#> yum install kernel kernel-devel-$(uname -r) python python-devel gcc git nasm`
+`#> yum install kernel-devel-$(uname -r) gcc git nasm`
 
 NOTE: When installing using a live image, it is difficult to actually update the kernel. Instead of doing this, you can simply install the kernel headers for the currently installed version. That is why the above command installs `kernel-devel-$(uname -r)`.
 
