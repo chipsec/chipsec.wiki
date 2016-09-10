@@ -20,6 +20,7 @@ Supports the following versions:
 
 2. Install additional packages for installed Python release (in any order)
    - pywin32: for Windows API support (http://sourceforge.net/projects/pywin32/)
+
    You may optionally need to install the following packages:
    - WConio if you need colored console output (http://newcenturycomputers.net/projects/wconio.html)
    - py2exe if you need to build chipsec executables (http://www.py2exe.org/)
@@ -35,9 +36,9 @@ Supports the following versions:
 
    Windows 10 64-bit / Windows 8, 8.1 64-bit (with Secure Boot enabled) / Windows Server 2016 64-bit / Windows Server 2012 64-bit (with Secure Boot enabled):
    - In CMD shell:
-```
-shutdown /r /t 0 /o
-```
+   ```
+   shutdown /r /t 0 /o
+   ```
    - Navigate: Troubleshooting > Advanced Settings > Startup Options > Reboot
    - After reset choose F7 "Disable driver signature checks"
 
