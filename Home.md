@@ -27,10 +27,8 @@ Some tests are best run from a minimal environment like the UEFI shell.
 ## Release Notes
 
 [1.2.5](1.2.5)
-
 [1.2.4](1.2.4)
-
-[1.2.3 June 2016](1.2.3)
-
+[1.2.3 - June 2016](1.2.3)
+[1.2.2 - October 2015](1.2.2)
 [1.2.0](1.2.0)
 
