@@ -36,9 +36,9 @@ Supports the following versions:
 
    Windows 10 64-bit / Windows 8, 8.1 64-bit (with Secure Boot enabled) / Windows Server 2016 64-bit / Windows Server 2012 64-bit (with Secure Boot enabled):
    - In CMD shell:
-   ```
-   shutdown /r /t 0 /o
-   ```
+     ```
+     shutdown /r /t 0 /o
+     ```
    - Navigate: Troubleshooting > Advanced Settings > Startup Options > Reboot
    - After reset choose F7 "Disable driver signature checks"
 
@@ -51,10 +51,10 @@ Supports the following versions:
      * ``` BcdEdit /set TESTSIGNING ON ```
      * Reboot
      * If doesn't work, run these additional commands:
-     ```
-     BcdEdit /set noIntegrityChecks ON
-     BcdEdit /set loadoptions DDISABLE_INTEGRITY_CHECKS
-     ```
+       ```
+       BcdEdit /set noIntegrityChecks ON
+       BcdEdit /set loadoptions DDISABLE_INTEGRITY_CHECKS
+       ```
 
    OR
    - Press F8 when booting Windows and choose "No driver signatures enforcement" option to turn off driver signature checks at all
