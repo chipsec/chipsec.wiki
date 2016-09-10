@@ -30,7 +30,7 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 [1.2.4](1.2.4)
 
-[1.2.3](1.2.3 June 2016)
+[1.2.3 June 2016](1.2.3)
 
 [1.2.0](1.2.0)
 
