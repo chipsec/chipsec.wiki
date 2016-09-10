@@ -34,5 +34,5 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 [1.2.2 - October 2015](1.2.2)
 
-[1.2.0](1.2.0)
+[1.2.0 - June 2015](1.2.0)
 
