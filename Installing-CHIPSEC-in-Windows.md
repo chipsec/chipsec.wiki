@@ -55,6 +55,7 @@ Supports the following server versions:
      If doesn't work, run these additional commands:
      * BcdEdit /set noIntegrityChecks ON
      * BcdEdit /set loadoptions DDISABLE_INTEGRITY_CHECKS
+
    OR
    - Press F8 when booting Windows and choose "No driver signatures enforcement" option to turn off driver signature checks at all
 
@@ -79,10 +80,3 @@ Then to stop/delete service:
 sc stop chipsec
 sc delete chipsec
 ```
-OR
-* Open Device Manager
-* Right click on computer name > "Add legacy hardware"
-* Next > "Install the hardware that I manually select from the list (Advanced)"
-* Next > Choose "System devices"
-* Next > "Have Disk"
-* Select chipsec.inf
