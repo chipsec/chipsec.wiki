@@ -51,10 +51,12 @@ Supports the following versions:
      * ``` BcdEdit /set TESTSIGNING ON ```
      * Reboot
      * If doesn't work, run these additional commands:
+
        ```
        BcdEdit /set noIntegrityChecks ON
        BcdEdit /set loadoptions DDISABLE_INTEGRITY_CHECKS
        ```
+
    OR
    - Press F8 when booting Windows and choose "No driver signatures enforcement" option to turn off driver signature checks at all
 
