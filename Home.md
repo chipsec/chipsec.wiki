@@ -28,7 +28,7 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 [1.2.5](1.2.5)
 
-[1.2.4](1.2.4)
+[1.2.4 - August 2016](1.2.4)
 
 [1.2.3 - June 2016](1.2.3)
 
