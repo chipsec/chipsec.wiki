@@ -1,8 +1,8 @@
-### Creating the Kali Live USB
+### Creating the Kali Linux Live USB
 
 [Download](https://www.kali.org/downloads/) and [install](http://docs.kali.org/category/installation) Kali Linux 
 
-### Install CHIPSEC
+### Installing CHIPSEC
 
 ##### Install the dependencies
 
