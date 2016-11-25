@@ -45,10 +45,6 @@ Now you can use these commands from any directory to run CHIPSEC:
 
 `sudo chipsec_util`
 
-`sudo python -m chipsec_main`
-
-`sudo python -m chipsec_util`
-
 ##### Manually install CHIPSEC package from latest source code
 
 Clone CHIPSEC Git repository and install it as a package:
