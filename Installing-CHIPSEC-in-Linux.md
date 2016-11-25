@@ -2,31 +2,26 @@ Installation in Linux
 -----------------------
 
 Tested on:
- - Linux 3.2.6 x32 (Mint/Ubuntu)
- - Linux 2.6.32 x32 (Ubuntu)
- - Fedora 20 LXDE 64bit
+* [Fedora LXDE 64bit](https://spins.fedoraproject.org/lxde/)
+* [Ubuntu 64bit](https://www.ubuntu.com/download)
+* [Debian 64bit and 32bit](https://www.debian.org/)
+* [Linux UEFI Validation (LUV)](https://01.org/linux-uefi-validation)
+* [ArchStrike Linux](https://archstrike.org/downloads)
+* [Kali Linux](https://www.kali.org/downloads/)
 
-Creating a Live Linux image with CHIPSEC:
+### Creating a Live Linux image
 
 1. Download things you will need:
-   - Download chipsec
-   - liveusb-creator: https://fedorahosted.org/liveusb-creator/
-   - desired Linux image (e.g. 64bit Fedora 20 LXDE)
-2. Use liveusb-creator to image a USB stick with the desired linux image. Include as much persistent storage as possible.
+* Desired Linux image (e.g. Fedora LXDE 64bit)
+* [liveusb-creator](https://fedorahosted.org/liveusb-creator/)
+2. Use liveusb-creator to image a USB stick with the desired Linux image. Include as much persistent storage as possible.
 3. Reboot to USB
-4. Update and install necessary packages
-
-   on Fedora: ```#> yum install kernel kernel-devel python python-devel gcc nasm```
-
-   on Debian-based distros (eg. Ubuntu): ```#> apt-get isntall linux-headers-*-all python python-devel gcc```
-
-5. Copy chipsec to the USB stick
 
 ### Installing CHIPSEC
 
 ##### Install the dependencies
 
-You will need to install or update the following dependencies before installing CHIPSEC:
+You will need to install or update necessary dependencies before installing CHIPSEC:
 
 `yum install kernel kernel-devel-$(uname -r) python python-devel gcc nasm`  
 or   
