@@ -65,12 +65,4 @@ To use CHIPSEC _in place_ without installing it:
 
 `sudo python chipsec_main.py`
 
-Note. To use CHIPSEC without installing it using `setup.py`, just build kernel module and helper components in place:
-
-`make -C ../drivers/linux`
-
-`cp ../drivers/linux/chipsec.ko ../chipsec/helper/linux/`
-
-`make -C ../chipsec/helper/linux/`
-
 For more information about installing and using CHIPSEC, please read [CHIPSEC manual](https://github.com/chipsec/chipsec/blob/master/chipsec-manual.pdf)
