@@ -8,27 +8,30 @@
 
 `apt-get install python python-devel gcc nasm linux-headers-[version]-all`
 
-NOTE: Install the linux headers for the currently running version of the linux kernel. You can determine this with `uname -r`
+NOTE: Install the linux headers for the currently running version of the Linux kernel. You can determine this with `uname -r`
 
-
-##### Copy CHIPSEC to the USB stick (or install git and `git clone https://github.com/chipsec/chipsec`)
+`pip install setuptools`
 
 ### Installing CHIPSEC
 
-##### Build the Linux driver for running system
+##### Install latest CHIPSEC release from PyPI repository
 
-`cd source/drivers/linux`
+`pip install chipsec`
 
-`make`
+##### Install CHIPSEC package from latest source code
 
-##### Load the CHIPSEC driver on running system
+Copy CHIPSEC to the USB drive (or install `git`)
 
-`cd source/drivers/linux`
+`git clone https://github.com/chipsec/chipsec`
 
-`sudo bash run.sh`
+`python setup.py install`
 
-##### Run CHIPSEC test modules on running system
+##### Run CHIPSEC
 
-`cd source/tool`
+`sudo chipsec_main`
 
-`sudo python chipsec_main.py`
+or
+
+`sudo chipsec_util`
+
+For more information about installing and using CHIPSEC, please read https://github.com/chipsec/chipsec/blob/master/chipsec-manual.pdf
