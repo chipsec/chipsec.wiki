@@ -1,6 +1,6 @@
 ### Creating the Kali Live USB
 
-[Download Kali linux](https://www.kali.org/downloads/) and install to a USB 
+[Download and install Kali Linux](https://www.kali.org/downloads/)
 
 ### Installing CHIPSEC
 
@@ -11,8 +11,6 @@
 NOTE: Install the linux headers for the currently running version of the Linux kernel. You can determine this with `uname -r`
 
 `pip install setuptools`
-
-### Installing CHIPSEC
 
 ##### Install latest CHIPSEC release from PyPI repository
 
