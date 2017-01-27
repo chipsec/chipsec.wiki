@@ -23,7 +23,7 @@ Tested on:
 
 You will need to install or update necessary dependencies before installing CHIPSEC:
 
-`yum install kernel kernel-devel-$(uname -r) python python-devel gcc nasm`  
+`yum install kernel kernel-devel-$(uname -r) python python-devel gcc nasm redhat-rpm-config git`  
 
 or   
 
