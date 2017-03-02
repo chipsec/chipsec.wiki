@@ -4,6 +4,8 @@
 
 [Platform Firmware Security Assessment with CHIPSEC - CanSecWest 2014](https://cansecwest.com/slides/2014/Platform%20Firmware%20Security%20Assessment%20wCHIPSEC-csw14-final.pdf)
 
+[Vulnerabilities and CHIPSEC Modules](Vulnerabilities and CHIPSEC Modules)
+
 ## Getting Started
 
 #### Creating a Bootable USB with CHIPSEC
