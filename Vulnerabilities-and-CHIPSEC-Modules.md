@@ -30,7 +30,7 @@ Known vulnerabilities can be mapped to CHIPSEC modules as follows:
 |   | DMA protections of SMRAM are not in use  | smm_dma  |   |
 |   | Graphics aperture redirection of SMRAM  | chipsec_util memconfig remap  |   |
 |   | Memory sinkhole vulnerability  | tools.cpu.sinkhole  |   |
-| **Secure/verified boot**  | Incorrect protection of secure boot configuration  |   |   |
+| **Secure boot**  | Incorrect protection of secure boot configuration  |   |   |
 |   | Root certificate  | common.bios_wp, common.secureboot.variables  |   |
 |   | Key exchange keys and whitelist/blacklist  | common.secureboot.variables  |   |
 |   | Controls in setup variable (CSM enable/disable, image verification policies, secure boot enable/disable, clear/restore keys) | chipsec_util uefi var-find Setup  |   |
@@ -38,6 +38,15 @@ Known vulnerabilities can be mapped to CHIPSEC modules as follows:
 |   | UEFI NVRAM is not write protected  | common.bios_wp  |   |
 |   | Insecure handling of secure boot disable  | chipsec_util uefi var-list  |   |
 | **Persistent firmware configuration**  |   |   |   |
+|   | Secure boot configuration is stored in unprotected variable  | common.secureboot.variables, chipsec_util uefi var-list  |   |
+|   | Variable permissions are not set according to specification  | common.uefi.access_uefispec  |   |
+|   | Sensitive data (like passwords) are stored in uefi variables  | chipsec_util uefi var-list (manual analysis)  |   |
+|   | Firmware doesn't sanitize pointers/addresses stored in variables  | chipsec_util uefi var-list (manual analysis)  |   |
+|   | Firmware hangs on invalid variable content  | chipsec_util uefi var-write, chipsec_util uefi var-delete (manual analysis) |   |
+|   | Hardware configuration stored in unprotected variables  | chipsec_util uefi var-list (manual analysis)  |   |
+|   | Re-creating variables with less restrictive permissions  | chipsec_util uefi var-write (manual analysis)  |   |
+|   | Variable NVRAM overflow  | chipsec_util uefi var-write (manual analysis)  |   |
+|   | Critical configuration is stored in unprotected CMOS  | chipsec_util cmos, common.rtclock  |   |
 | **Platform hardware configuration**  |   |   |   |
 | **Runtime firmware (eg. SMI handlers)**  |   |   |   |
 | **Boot time firmware**  |   |   |   |
