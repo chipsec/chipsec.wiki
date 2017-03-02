@@ -24,7 +24,19 @@ Known vulnerabilities can be mapped to CHIPSEC modules as follows:
 |   | BIOS interface is not locked | common.bios_ts |   | 
 |   | SMI configuration is not locked (SMI race condition) | common.smi_lock |   | 
 | **Runtime protection of SMRAM**  |   |   |   |
-| **Secure/verified boot**  |   |   |   |
+|   | Compatability SMRAM is not locked  | common.smm  |   |
+|   | SMM cache attack  | common.smrr  |   |
+|   | Memory remapping vulnerability in SMM protection  | remap  |   |
+|   | DMA protections of SMRAM are not in use  | smm_dma  |   |
+|   | Graphics aperture redirection of SMRAM  | chipsec_util memconfig remap  |   |
+|   | Memory sinkhole vulnerability  | tools.cpu.sinkhole  |   |
+| **Secure/verified boot**  | Incorrect protection of secure boot configuration  |   |   |
+|   | Root certificate  | common.bios_wp, common.secureboot.variables  |   |
+|   | Key exchange keys and whitelist/blacklist  | common.secureboot.variables  |   |
+|   | Controls in setup variable (CSM enable/disable, image verification policies, secure boot enable/disable, clear/restore keys) | chipsec_util uefi var-find Setup  |   |
+|   | TE header confusion  | tools.secureboot.te  |   |
+|   | UEFI NVRAM is not write protected  | common.bios_wp  |   |
+|   | Insecure handling of secure boot disable  | chipsec_util uefi var-list  |   |
 | **Persistent firmware configuration**  |   |   |   |
 | **Platform hardware configuration**  |   |   |   |
 | **Runtime firmware (eg. SMI handlers)**  |   |   |   |
