@@ -48,6 +48,11 @@ Known vulnerabilities can be mapped to CHIPSEC modules as follows:
 |   | Variable NVRAM overflow  | chipsec_util uefi var-write (manual analysis)  |   |
 |   | Critical configuration is stored in unprotected CMOS  | chipsec_util cmos, common.rtclock  |   |
 | **Platform hardware configuration**  |   |   |   |
+|   | Boot block top-swap mode is not locked  | common.bios_ts  |   |
+|   | Architectural features not locked  | common.ia32cfg  |   |
+|   | Memory mamp is not locked  | memconfig  |   |
+|   | IOMMU usage  | chipsec_util iommu  |   |
+|   | Memory remapping is not locked  | remap  |   |
 | **Runtime firmware (eg. SMI handlers)**  |   |   |   |
 | **Boot time firmware**  |   |   |   |
 | **Power state transitions (eg. resume from sleep)**  |   |   |   |
