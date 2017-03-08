@@ -54,8 +54,36 @@ Known vulnerabilities can be mapped to CHIPSEC modules as follows:
 |   | IOMMU usage  | chipsec_util iommu  |   |
 |   | Memory remapping is not locked  | remap  |   |
 | **Runtime firmware (eg. SMI handlers)**  |   |   |   |
+|   | SMI handlers use pointers/addresses from OS without validation  | tools.smm.smm_ptr  |   |
+|   | Legacy SMI handlers call legacy BIOS outside SMRAM  |   |   |
+|   | INT15 in legacy SMI handlers  |   |   |
+|   | UEFI SMI handlers call UEFI services outside SMRAM  |   |   |
+|   | Malicious CommBuffer pointer and contents  |   |   |
+|   | Race condition during SMI handler  |   |   |
+|   | Authenticated variables SMI handler is not implemented  | chipsec_util uefi var-write  |   |
+|   | SmmRuntime vulnerability  | tools.uefi.blacklist  |   |
 | **Boot time firmware**  |   |   |   |
+|   | Software vulnerabilities when parsing, decompressing, and loading data from ROM  |   |   |
+|   | Software vulnerabilities in implementation of digital signature verification  |   |   |
+|   | Pointers stored in UEFI variables and used during boot  | chipsec_util uefi var-write  |   |
+|   | Loading unsigned PCI option ROMs | chipsec_util pci xrom  |   |
+|   | Boot hangs due to error condition (eg. ASSERT)  |   |   |
 | **Power state transitions (eg. resume from sleep)**  |   |   |   |
+|   | Insufficient protection of S3 boot script table  | common.uefi.s3bootscript, tools.uefi.s3script_modify  |   |
+|   | Dispatch opcodes in S3 boot script call functions in unprotected memory  | common.uefi.s3bootscript, tools.uefi.s3script_modify  |   |
+|   | S3 boot script interpreter stored in unprotected memory  |   |   |
+|   | Pointer to S3 boot script table in unprotected UEFI variable  | common.uefi.s3bootscript, tools.uefi.s3script_modify  |   |
+|   | Critical setting not recorded in S3 boot script table  | chipsec_util uefi s3bootscript (manual analysis)  |   |
+|   | OS waking vector in ACPI tables can be modified  | chipsec_util acpi dump (manual analysis)  |   |
+|   | Using pointers on S3 resume stored in unprotected UEFI variables  | chipsec_util uefi var-write  |   |
 | **Firmware update**  |   |   |   |
+|   | Software vulnerabilities when parsing firmware updates  |   |   |
+|   | Unauthenticated firmware updates  |   |   |
+|   | Runtime firmware update that can be interrupted  |   |   |
+|   | Signature not checked on capsule update executable  |   |   |
 | **Network interfaces**  |   |   |   |
+|   | Software vulnerabilities when handling messages over network interfaces  |   |   |
+|   | Booting unauthenticated firmware over unprotected network interfaces  |   |   |
 | **Misc**  |   |   |   |
+|   | BIOS keyboard buffer is not cleared during boot  | common.bios_kbrd_buffer  |   |
+|   | DMA attack from devices during firmware execution  |   |   |
