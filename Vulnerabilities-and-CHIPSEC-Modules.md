@@ -6,7 +6,7 @@ When checking for known vulnerabilities, CHIPSEC test modules return standard va
 | FAILED  | We have detected a known **vulnerability**  |
 | WARNING  | We have detected something that could be a vulnerability but **manual analysis is required** to confirm. (Inconclusive)  |
 | SKIPPED  | N/A because either we did not port the test to this platform or because it does not apply to the system at all  |
-| ERROR  | Something went wrong  |
+| ERROR  | Something went wrong in the execution of CHIPSEC |
 
 
 Known vulnerabilities can be mapped to CHIPSEC modules as follows:
