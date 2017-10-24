@@ -1,11 +1,8 @@
 Installation in Windows
 ====================================================================
 
-CHIPSEC supports Windows, Linux, and UEFI shell. Circumstances surrounding the  target platform may change
-which of these environments is most appropriate. When running CHIPSEC as part of a corporate IT management
-infrastructure, Windows may be preferred. However, sometimes it may be preferable to assess the platform
-security without interfering with the normal operating system. In these instances, CHIPSEC may be run from
-a bootable USB thumb drive - either a Live Linux image or a UEFI shell.
+CHIPSEC supports Windows, Linux, and UEFI shell. Circumstances surrounding the target platform may change
+which of these environments is most appropriate. CHIPSEC can be installed under Windows or Linux, but wometimes it may be preferable to assess the platform security without interfering with the normal operating system. In these instances, CHIPSEC may be run from a bootable USB thumb drive - either a Live Linux image or a UEFI shell.
 
 
 Windows
@@ -14,6 +11,8 @@ Windows
 Supports the following versions:
  - Windows 7, 8, 8.1, 10 x86 and AMD64
  - Windows Server 2008, 2012, 2016 x86 and AMD64
+
+NOTE: CHIPSEC has support to use the driver from RWEverything (https://rweverything.com/). If RWEverything is installed, it should not be necessary to compile/load the CHIPSEC driver (until you run into some feature we didn't enable yet -- open a bug if you do!).
 
 
 1. Install Python 2.7 (https://www.python.org/downloads/)
