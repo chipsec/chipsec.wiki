@@ -10,7 +10,7 @@
 
 This will create a /efi/Tools directory with Python.efi and /efi/StdLib with subdirectories for dependencies.
 
-##### Copy the contents of CHIPSEC (source/tool) to the USB drive.
+##### Copy the contents of CHIPSEC to the USB drive.
 
 ##### Reboot to the USB drive (this will boot to UEFI shell).
 
@@ -18,6 +18,6 @@ This will create a /efi/Tools directory with Python.efi and /efi/StdLib with sub
 
 `fs0:`
 
-`cd source/tool`
+`cd chipsec`
 
 `python chipsec_main.py`
