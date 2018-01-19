@@ -14,6 +14,7 @@
     * This will create a /efi/Tools directory with Python.efi and /efi/StdLib with subdirectories for dependencies.
 1. Copy the contents of CHIPSEC to the USB drive.
     * You may need to enable booting from USB in BIOS setup.
+    * You will need to disable UEFI Secure Boot to boot to the UEFI Shell.
 1. Reboot to the USB drive (this will boot to UEFI shell).
 
 ### Run CHIPSEC in UEFI Shell:
