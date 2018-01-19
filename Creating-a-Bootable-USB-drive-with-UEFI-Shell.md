@@ -1,0 +1,25 @@
+### Building a Bootable USB drive with UEFI Shell (x64)
+
+1. Format your media as FAT32
+1. Create the following directory structure in the root of the new media
+    * /efi/boot
+1. Download the UEFI Shell (Shell.efi) from the following link
+    * https://github.com/tianocore/edk2/raw/master/ShellBinPkg/UefiShell/X64/Shell.efi
+1. Rename the UEFI shell file to Bootx64.efi
+1. Copy the UEFI shell (now Bootx64.efi) to the /efi/boot directory
+
+### Installing CHIPSEC
+
+1. Extract the contents of `__install__/UEFI/chipsec_uefi_[x64|i586|IA32].zip` to the USB drive, as appropriate.
+    * This will create a /efi/Tools directory with Python.efi and /efi/StdLib with subdirectories for dependencies.
+1. Copy the contents of CHIPSEC to the USB drive.
+    * You may need to enable booting from USB in BIOS setup.
+1. Reboot to the USB drive (this will boot to UEFI shell).
+
+### Run CHIPSEC in UEFI Shell:
+
+`fs0:`
+
+`cd chipsec`
+
+`python chipsec_main.py`
