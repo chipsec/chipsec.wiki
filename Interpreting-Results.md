@@ -21,9 +21,9 @@ Each test module can log additional messaging in addition to the return value. I
 
 | Test | PASSED Message | FAILED Message | WARNING Message | Notes
 |---|---|---|---|---|
-| memconfig | PASSED | FAILED | WARNING | notes |
-| remap | PASSED | FAILED | WARNING | notes |
-| smm_dma| PASSED | FAILED | WARNING | notes |
+| memconfig | All memory map registers seem to be locked down | Not all memory map registers are locked down | N/A | |
+| remap | Memory Remap is configured correctly and locked | Memory Remap is not properly configured/locked. Remaping attack may be possible. | N/A | |
+| smm_dma| TSEG is properly configured. SMRAM is protected from DMA attacks. | "TSEG is properly configured, but the configuration is not locked." or  "TSEG is not properly configured. Portions of SMRAM may be vulnerable to DMA attacks" | TSEG is properly configured but can't determine if it covers entire SMRAM | |
 | common.bios_kbrd_buffer | PASSED | FAILED | WARNING | notes |
 | common.bios_smi | PASSED | FAILED | WARNING | notes |
 | common.bios_ts | PASSED | FAILED | WARNING | notes |
