@@ -13,7 +13,7 @@ Currently, the SKIPPED return value is ambiguous. The proposed **new** definitio
 | WARNING  | We have detected something that could be a vulnerability but **manual analysis is required** to confirm. (Inconclusive)  |
 | SKIPPED_NOT_IMPLEMENTED  | CHIPSEC currently has not implemented support for this test on this platform. |
 | SKIPPED_NOT_APPLICABLE | The issue checked by this module is not applicable to this platform. This result can be ignored. |
-| INFORMATION  | This module does not check for a vulnerability. It just prints information. |
+| INFORMATION  | This module does not check for a vulnerability. It just prints information about the system. |
 | ERROR  | Something went wrong in the execution of CHIPSEC |
 
 
