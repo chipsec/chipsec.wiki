@@ -39,7 +39,7 @@ Each test module can log additional messaging in addition to the return value. I
 | common.cpu.spectre_v2 | "CPU and OS support hardware mitigations (enhanced IBRS and STIBP)" | "CPU mitigation (IBRS) is missing" | "CPU supports mitigation (IBRS) but doesn't support enhanced IBRS" or "CPU supports mitigation (enhanced IBRS) but OS is not using it" or "CPU supports mitigation (enhanced IBRS) but STIBP is not supported/enabled"| |
 | common.secureboot.variables | 'All Secure Boot UEFI variables are protected' |  'Not all Secure Boot UEFI variables are protected' (failure when secure boot is enabled) | 'Not all Secure Boot UEFI variables are protected' (warning when secure boot is disabled) | |
 | common.uefi.access_uefispec | 'All checked EFI variables are protected according to spec.' | 'Some EFI variables were not protected according to spec.' | Extra/Missing attributes | |
-| common.uefi.s3bootscript | N/A | 'S3 Boot-Script and Dispatch entry-points do not appear to be protected' | 'S3 Boot-Script is not in SMRAM but Dispatch entry-points appear to be protected. Recommend further testing' or | unfortunately, if the boot script is well protected (in SMRAM) we cannot find it at all and end up returning WARNING |
+| common.uefi.s3bootscript | N/A | 'S3 Boot-Script and Dispatch entry-points do not appear to be protected' | 'S3 Boot-Script is not in SMRAM but Dispatch entry-points appear to be protected. Recommend further testing' or | unfortunately, if the boot script is well protected (in SMRAM) we cannot find it at all and end up returning warning |
 
 ### Tools
 CHIPSEC also contains tools such as fuzzers, which require a knowledgeable user to run. We can examine the usability of these tools as well. 
