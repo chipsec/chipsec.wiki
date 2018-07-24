@@ -1,4 +1,4 @@
-# Python 3 Conversion
+# Overview
 
 Due to the scheduled end of support for Python 2.7 in 2020 we are starting a project to convert CHIPSEC to run under Python 3.4.  To limit the impact of this conversion we are planning to support Python 2.7 and Python 3.4 with the same code.  Once the code has been converted to support both Python 2.7 and 3.4 a further discussion of removing python 2.7 support can be started.
 
