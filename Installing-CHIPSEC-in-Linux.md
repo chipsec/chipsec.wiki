@@ -35,16 +35,6 @@ You will also need to install `setuptools` package:
 
 `pip install setuptools`
 
-##### Install latest CHIPSEC release from PyPI repository
-
-`pip install chipsec`
-
-Now you can use these commands from any directory to run CHIPSEC:
-
-`sudo chipsec_main`
-
-`sudo chipsec_util`
-
 ##### Manually install CHIPSEC package from latest source code
 
 Clone CHIPSEC Git repository and install it as a package:
