@@ -25,3 +25,6 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 [Installing CHIPSEC in Linux](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Linux)
 
+
+## Training
+[Creating CHIPSEC Modules & Commands](../files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
