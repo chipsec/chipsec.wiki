@@ -2,7 +2,7 @@ Installation in Windows
 ====================================================================
 
 CHIPSEC supports Windows, Linux, and UEFI shell. Circumstances surrounding the target platform may change
-which of these environments is most appropriate. CHIPSEC can be installed under Windows or Linux, but wometimes it may be preferable to assess the platform security without interfering with the normal operating system. In these instances, CHIPSEC may be run from a bootable USB thumb drive - either a Live Linux image or a UEFI shell.
+which of these environments is most appropriate. CHIPSEC can be installed under Windows or Linux, but sometimes it may be preferable to assess the platform security without interfering with the normal operating system. In these instances, CHIPSEC may be run from a bootable USB thumb drive - either a Live Linux image or a UEFI shell.
 
 
 Windows
@@ -22,7 +22,6 @@ Supports the following versions:
 
    You may optionally need to install the following packages:
    - WConio if you need colored console output (http://newcenturycomputers.net/projects/wconio.html)
-   - py2exe if you need to build chipsec executables (http://www.py2exe.org/)
 
 3. Build chipsec Windows driver (skip this step if you already have chipsec_hlpr.sys driver binary for your version of Windows)
    See instructions in <CHIPSEC_PATH>\\source\\drivers\\win7\\readme
