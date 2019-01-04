@@ -1,38 +1,50 @@
-Mac OS X Installation
+MacOS Installation
 =====================
    
  **WARNING: MacOS support is currently in Beta release**
 
+## Install CHIPSEC Dependencies
+
+Install XCODE from the App Store
+ 
+Install Python 2.7, PIP and setuptools packages. Please see instructions [here](http://docs.python-guide.org/en/latest/starting/install/osx/)
+
+Turn the System Integrity Protection (SIP) off. See [Configuring SIP](https://developer.apple.com/library/mac/documentation/Security/Conceptual/System_Integrity_Protection_Guide/ConfiguringSystemIntegrityProtection/ConfiguringSystemIntegrityProtection.html)
+
+	An alternative to disabling SIP and allowing untrusted/unsigned kexts to load can be enabled by running the following command:
+
+	# csrutil enable --without kext
+
 ## Installing Chipsec
-1. Install XCODE form the App Store
-    * If you get xcodebuild requires xcode error run `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer` 
 
-2. Install Python 2.7, PIP and setuptools packages. Please see instructions [here](http://docs.python-guide.org/en/latest/starting/install/osx/)
+Clone CHIPSEC Git repository:
 
-3. Turn the System Integrity Protection (SIP) off. See [Configuring SIP] (https://developer.apple.com/library/mac/documentation/Security/Conceptual/System_Integrity_Protection_Guide/ConfiguringSystemIntegrityProtection/ConfiguringSystemIntegrityProtection.html)
+	# git clone https://github.com/chipsec/chipsec
 
-**Installing Manually**
+To install CHIPSEC as a package:
 
-Clone chipsec Git repository and install it as a package:
+	# python setup.py install
 
-	``# git clone https://github.com/chipsec/chipsec``
+	# sudo chipsec_main
 
-	``# python setup.py install``
+To use CHIPSEC _in place_ without installing it:
 
-	``# sudo chipsec_main``
+	# python setup.py build_ext -i
 
-To use CHIPSEC *in place* without installing it:
+	# sudo python chipsec_main.py
 
-	``# python setup.py build_ext -i``
+To build chipsec.kext on your own and load:
 
-	``# sudo python chipsec_main.py``
+	 Please follow the instructions in ``drivers/osx/README``.
 
-.. note:: You can build chipsec.kext on your own and load it using ``kextutil``. Please follow the instructions in ``drivers/osx/README``.
+## CHIPSEC cleanup
+When done using CHIPSEC, ensure the driver is unloaded and re-enable the System Integrity Protection:
 
-	An alternative to disabling SIP and allowing untrusted/unsigned kexts to load can be enabled by running the following command.
+	# kextunload -b com.google.chipsec
 
-	``# csrutil enable --without kext``
+	# csrutil enable
 
-When done, unload the driver and re-enable the System Integrity Protection
+## Build Errors
+xcodebuild requires xcode error during CHIPSEC install:
 
-	``# kextunload -b com.google.chipsec``
+     #sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
