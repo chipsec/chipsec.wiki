@@ -21,7 +21,7 @@ Clone CHIPSEC Git repository:
 
 	# git clone https://github.com/chipsec/chipsec
 
-To install CHIPSEC as a package:
+To install and run CHIPSEC as a package:
 
 	# python setup.py install
 
@@ -35,7 +35,7 @@ To use CHIPSEC _in place_ without installing it:
 
 To build chipsec.kext on your own and load:
 
-	 Please follow the instructions in ``drivers/osx/README``.
+	 Please follow the instructions in drivers/osx/README.
 
 ## CHIPSEC cleanup
 When done using CHIPSEC, ensure the driver is unloaded and re-enable the System Integrity Protection:
