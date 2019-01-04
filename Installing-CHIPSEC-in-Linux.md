@@ -29,6 +29,10 @@ or
 
 `apt-get install build-essential python-dev python gcc linux-headers-$(uname -r) nasm`
 
+or
+
+`pacman -S python2 python2-setuptools nasm linux-headers`
+
 You can use CHIPSEC on a desired Linux distribution or create a live Linux image on a USB flash drive and boot to it. For example, you can use [liveusb-creator](https://fedorahosted.org/liveusb-creator/) to create live Fedora image on a USB drive.
 
 You will also need to install `setuptools` package:
