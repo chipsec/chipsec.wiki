@@ -35,9 +35,9 @@ To use CHIPSEC _in place_ without installing it:
 
 To build chipsec.kext on your own and load:
 
-	 Please follow the instructions in drivers/osx/README.
+	 Please follow the instructions in drivers/osx/README
 
-## CHIPSEC cleanup
+## CHIPSEC Cleanup
 When done using CHIPSEC, ensure the driver is unloaded and re-enable the System Integrity Protection:
 
 	# kextunload -b com.google.chipsec
