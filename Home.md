@@ -29,3 +29,6 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 ## Training
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
+
+[BSidesPDX 2018 Workshop](https://github.com/chipsec/chipsec/wiki/BSidesPDX-2018-Workshop)
+
