@@ -18,7 +18,7 @@ Supports the following versions:
 1. Install Python 2.7 (https://www.python.org/downloads/)
 
 2. Install additional packages for installed Python release (in any order)
-   - pywin32: for Windows API support (http://sourceforge.net/projects/pywin32/)
+   - pywin32: for Windows API support (https://pypi.org/project/pywin32/#files)
 
    You may optionally need to install the following packages:
    - WConio if you need colored console output (http://newcenturycomputers.net/projects/wconio.html)
