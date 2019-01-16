@@ -11,7 +11,7 @@ Install Python 2.7, PIP and setuptools packages. Please see instructions [here](
 
 Turn the System Integrity Protection (SIP) off. See [Configuring SIP](https://developer.apple.com/library/mac/documentation/Security/Conceptual/System_Integrity_Protection_Guide/ConfiguringSystemIntegrityProtection/ConfiguringSystemIntegrityProtection.html)
 
-	An alternative to disabling SIP and allowing untrusted/unsigned kexts to load can be enabled by running the following command:
+An alternative to disabling SIP and allowing untrusted/unsigned kexts to load can be enabled by running the following command:
 
 	# csrutil enable --without kext
 
