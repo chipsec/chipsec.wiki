@@ -5,6 +5,10 @@ Due to the scheduled end of support for Python 2.7 in 2020 we are starting a pro
 ## Development Branch
 The current branch used to stage and validate changes is located here.  Any changes related to this work can be submitted to this branch for review.
 
+### Current Branch:
+[python3-beta](https://github.com/chipsec/chipsec/tree/python3-beta)
+
+### Previous Branches:
 [python3-dev1](https://github.com/chipsec/chipsec/tree/python3-dev1)
 
 ## Stage 1
