@@ -4,7 +4,7 @@
 1. Create the following directory structure in the root of the new media
     * /efi/boot
 1. Download the UEFI Shell (Shell.efi) from the following link
-    * https://github.com/tianocore/edk2/raw/master/ShellBinPkg/UefiShell/X64/Shell.efi
+    * https://github.com/tianocore/edk2/blob/UDK2018/ShellBinPkg/UefiShell/X64/Shell.efi
 1. Rename the UEFI shell file to Bootx64.efi
 1. Copy the UEFI shell (now Bootx64.efi) to the /efi/boot directory
 
