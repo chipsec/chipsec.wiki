@@ -32,3 +32,5 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 [BSidesPDX 2018 Workshop](https://github.com/chipsec/chipsec/wiki/BSidesPDX-2018-Workshop)
 
+## Community Meetings
+Community meetings are held [quarterly](https://github.com/chipsec/chipsec/wiki/Quarterly-Community-Meetings).
