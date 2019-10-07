@@ -1,28 +1,28 @@
 ### Overview
 We'll be holding a quarterly meeting to discuss updates and take any questions / open items from the community.
 
-### Calendar Invite
-[Calendar Invite Link](http://tianocore.org/CHIPSEC%20Quarterly%20Community%20Meeting.ics)
-
 ### Meeting Date
 2nd Wednesday of the quarter, 9am PST
 
 ### Meeting Minutes
-[November 2018](https://docs.google.com/document/d/1vQLnvHTfoh2Z8__9mC_D0k3beb9NWnyR9c_AEXxPmNE/edit?ts=5bec7afe)
+[Meeting Minutes Google Doc](https://docs.google.com/document/d/1vQLnvHTfoh2Z8__9mC_D0k3beb9NWnyR9c_AEXxPmNE/edit?ts=5bec7afe)
 
 ### Join Info
-Join Zoom Meeting  
-https://zoom.us/j/234475582  
+Meeting URL
+https://bluejeans.com/889357567
 
-One tap mobile  
-+16465588656,,234475582# US (New York)  
-+17207072699,,234475582# US  
+Meeting ID
+889 357 567
 
-Dial by your location  
-        +1 646 558 8656 US (New York)  
-        +1 720 707 2699 US  
-Meeting ID: 234 475 582  
-Find your local number: https://zoom.us/u/abOtdJckxL  
+Want to dial in from a phone?
+
+Dial one of the following numbers:
++1.408.740.7256 (US (San Jose))
++1.408.317.9253 (US (Primary, San Jose))
+(see all numbers - https://www.bluejeans.com/numbers)
+
+Enter the meeting ID and passcode followed by #
+  
 
 ### Contact
 Questions & Comments are welcome: stephano.cetola@linux.intel.com
