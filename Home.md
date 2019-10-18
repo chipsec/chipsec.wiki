@@ -1,4 +1,4 @@
-# Welcome to the chipsec wiki!
+# Welcome to the CHIPSEC wiki!
 
 ## Platform Security Assessment 
 
