@@ -36,4 +36,4 @@ Some tests are best run from a minimal environment like the UEFI shell.
 Community meetings are held [quarterly](https://github.com/chipsec/chipsec/wiki/Quarterly-Community-Meetings).
 
 ## Future Initiatives
-
+[Reorganize Module Directory Structure](https://github.com/chipsec/chipsec/wiki/Reorganize-Module-Directory-Structure)
