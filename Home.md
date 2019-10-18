@@ -34,3 +34,6 @@ Some tests are best run from a minimal environment like the UEFI shell.
 
 ## Community Meetings
 Community meetings are held [quarterly](https://github.com/chipsec/chipsec/wiki/Quarterly-Community-Meetings).
+
+## Future Initiatives
+
