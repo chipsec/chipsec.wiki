@@ -3,33 +3,33 @@ There is currently no real organization to the modules directory.  To better org
 
 * chipsec
   * modules
-    * boot_integrity
-    * cpu
-    * debug
-    * DMA_protection
-    * graphics
-    * memory
-    * pch
-    * smm
-    * spd
-    * spi_flash
-    * system_agent
-    * vmm
-  * platform
-    * bdw
-    * ...
-  * tools
-    * boot_integrity
-    * cpu
-    * debug
-    * DMA_protection
-    * graphics
-    * memory
-    * pch
-    * smm
-    * spd
-    * spi_flash
-    * system_agent
-    * vmm
+    * check
+      * boot_integrity
+      * cpu
+      * debug
+      * DMA_protection
+      * graphics
+      * memory
+      * pch
+      * platform
+      * smm
+      * spd
+      * spi_flash
+      * system_agent
+      * vmm
+    * tools
+      * boot_integrity
+      * cpu
+      * debug
+      * DMA_protection
+      * graphics
+      * memory
+      * pch
+      * smm
+      * spd
+      * spi_flash
+      * system_agent
+      * vmm
+
 ### Timeline
 December 2019
