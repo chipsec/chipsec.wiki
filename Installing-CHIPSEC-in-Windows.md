@@ -6,7 +6,7 @@ Windows Server 2008, 2012, 2016 x86 and AMD64
 
     CHIPSEC has removed support for the RWEverything (https://rweverything.com/) driver due to PCI configuration space access issues.
 
-## Prerequisites
+## Install CHIPSEC Dependencies
 
 Python 2.7 or 3.7 or higher (https://www.python.org/downloads/)  
 
