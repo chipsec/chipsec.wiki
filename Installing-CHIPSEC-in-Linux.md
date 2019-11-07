@@ -1,5 +1,4 @@
-Installation in Linux
------------------------
+# Linux Installation 
 
 Tested on:
 * [Fedora LXDE 64bit](https://spins.fedoraproject.org/lxde/)
@@ -9,19 +8,11 @@ Tested on:
 * [ArchStrike Linux](https://archstrike.org/downloads)
 * [Kali Linux](https://www.kali.org/downloads/)
 
-### Creating a Live Linux image
+Run CHIPSEC on a desired Linux distribution or create a live Linux image on a USB flash drive and boot to it.
 
-1. Download things you will need:
-* Desired Linux image (e.g. Fedora LXDE 64bit)
-* [liveusb-creator](https://fedorahosted.org/liveusb-creator/)
-2. Use liveusb-creator to image a USB stick with the desired Linux image. Include as much persistent storage as possible.
-3. Reboot to USB
+## Prerequisites
 
-### Installing CHIPSEC
-
-##### Install the dependencies
-
-You will need to install or update necessary dependencies before installing CHIPSEC:
+Install or update necessary dependencies before installing CHIPSEC:
 
 `dnf install kernel kernel-devel-$(uname -r) python python-devel gcc nasm redhat-rpm-config elfutils-libelf-devel git`  
 
@@ -33,26 +24,23 @@ or
 
 `pacman -S python2 python2-setuptools nasm linux-headers`
 
-You can use CHIPSEC on a desired Linux distribution or create a live Linux image on a USB flash drive and boot to it. For example, you can use [liveusb-creator](https://fedorahosted.org/liveusb-creator/) to create live Fedora image on a USB drive.
 
-You will also need to install `setuptools` package:
+Install setuptools package:
 
 `pip install setuptools`
 
-##### Manually install CHIPSEC package from latest source code
+## Building
+Clone CHIPSEC source
+`git clone https://github.com/chipsec/chipsec.git`
 
-Clone CHIPSEC Git repository and install it as a package:
-
-`git clone https://github.com/chipsec/chipsec`
-
-`python setup.py install`
-
-`sudo chipsec_main`
-
-To use CHIPSEC _in place_ without installing it:
-
+Build the Driver and Compression Tools
 `python setup.py build_ext -i`
 
-`sudo python chipsec_main.py`
 
-For more information about installing and using CHIPSEC, please read [CHIPSEC manual](https://github.com/chipsec/chipsec/blob/master/chipsec-manual.pdf)
+## Creating a Live Linux image
+
+1. Download things you will need:  
+   * Desired Linux image (e.g. Fedora LXDE 64bit)  
+   * [liveusb-creator](https://fedorahosted.org/liveusb-creator/)  
+2. Use liveusb-creator to image a USB stick with the desired Linux image. Include as much persistent storage as possible.  
+3. Reboot to USB
