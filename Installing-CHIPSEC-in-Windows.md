@@ -12,7 +12,13 @@ Python 2.7 or 3.7 or higher (https://www.python.org/downloads/)
 
     CHIPSEC will be deprecating support for Python2 in June 2020 
 
-pywin32: for Windows API support (https://pypi.org/project/pywin32/#files)
+pywin32: for Windows API support (https://pypi.org/project/pywin32/#files)  
+
+    `pip install pywin32`
+
+setuptools: (https://pypi.org/project/setuptools/)  
+
+    `pip install setuptools`
 
 WConio: Optional. For colored console output (http://newcenturycomputers.net/projects/wconio.html)
 
