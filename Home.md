@@ -1,31 +1,45 @@
-# Welcome to the CHIPSEC wiki!
+# CHIPSEC
 
-## Platform Security Assessment 
+CHIPSEC is a framework for analyzing platform level security of hardware, devices, system firmware, low-level protection mechanisms, and the configuration of various platform components.
 
-[Platform Firmware Security Assessment with CHIPSEC - CanSecWest 2014](https://cansecwest.com/slides/2014/Platform%20Firmware%20Security%20Assessment%20wCHIPSEC-csw14-final.pdf)
+It contains a set of modules, including simple tests for hardware protections and correct configuration, tests for vulnerabilities in firmware and platform components, security assessment and fuzzing tools for various platform devices and interfaces, and tools acquiring critical firmware and device artifacts.
 
-[Vulnerabilities and CHIPSEC Modules](https://github.com/chipsec/chipsec/wiki/Vulnerabilities-and-CHIPSEC-Modules)
+CHIPSEC can run on *Windows*, *Linux*, *Mac OS* and *UEFI shell*. Mac OS support is Beta.
 
+**WARNING**
+     
+    Chipsec should only be used on test systems! 
+    
+    It should not be installed/deployed on production end-user systems.
 
-## Getting Started
+    There are multiple reasons for that:
 
-#### Creating a Bootable USB with CHIPSEC
-One easy way to try CHIPSEC without installing anything is to create a bootable USB. Simply boot off the USB drive, and run CHIPSEC under Linux. Platform security testing is just as valid in this environment.
+    1. Chipsec kernel drivers provide direct access to hardware resources to
+    user-mode applications (for example, access to physical memory). When installed on
+    production systems this could allow malware to access privileged hardware resources.
 
-[Installing CHIPSEC in Linux](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Linux)
+    2. The driver is distributed as source code. In order to load it on Operating System
+    which requires kernel drivers to be signed (for example, 64 bit versions of
+    Microsoft Windows 7 and higher), it is necessary to enable TestSigning (or equivalent)
+    mode and sign the driver executable with test signature. Enabling TestSigning
+    (or equivalent) mode turns off an important OS kernel protection and should not be done
+    on production systems.
 
-Some tests are best run from a minimal environment like the UEFI shell. 
+    3. Due to the nature of access to hardware, if any chipsec module issues incorrect access
+    to hardware resources, Operating System can hang or panic.
 
-[Creating a Bootable USB drive with UEFI Shell](https://github.com/chipsec/chipsec/wiki/Creating-a-Bootable-USB-drive-with-UEFI-Shell)
+## Installation
+CHIPSEC supports Windows, Linux, Mac OS X, DAL and UEFI shell. Circumstances surrounding the target platform may change which of these environments is most appropriate. 
 
+[Windows Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Windows)
 
-#### Installing CHIPSEC 
+[DAL Windows Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-DAL-Windows)
 
-[Installing CHIPSEC in Windows](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Windows)
+[Linux Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Linux)
 
-[Installing CHIPSEC in Linux](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Linux)
+[MacOS Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-MacOS)
 
-[Installing CHIPSEC in MacOS](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-MacOS)
+[UEFI Shell Installation](https://github.com/chipsec/chipsec/wiki/Creating-a-Bootable-USB-drive-with-UEFI-Shell)
 
 ## Training
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
@@ -37,3 +51,9 @@ Community meetings are held [quarterly](https://github.com/chipsec/chipsec/wiki/
 
 ## Future Initiatives
 [Reorganize Module Directory Structure](https://github.com/chipsec/chipsec/wiki/Reorganize-Module-Directory-Structure)
+
+## Platform Security Assessment 
+
+[Platform Firmware Security Assessment with CHIPSEC - CanSecWest 2014](https://cansecwest.com/slides/2014/Platform%20Firmware%20Security%20Assessment%20wCHIPSEC-csw14-final.pdf)
+
+[Vulnerabilities and CHIPSEC Modules](https://github.com/chipsec/chipsec/wiki/Vulnerabilities-and-CHIPSEC-Modules)
