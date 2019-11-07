@@ -15,7 +15,7 @@ An alternative to disabling SIP and allowing untrusted/unsigned kexts to load ca
 
 	# csrutil enable --without kext
 
-## Installing Chipsec
+## Building Chipsec
 
 Clone CHIPSEC Git repository:
 
