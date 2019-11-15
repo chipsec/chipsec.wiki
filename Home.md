@@ -50,6 +50,19 @@ Use `--no-driver` command-line option to skip loading the kernel module.  This o
 
 [Running Chipsec](https://github.com/chipsec/chipsec/wiki/Running-in-Shell)  
 
+## Module & Command Development  
+[Architecture Overview](https://github.com/chipsec/chipsec/wiki/Architecture-Overview)  
+
+[Configuration Files](https://github.com/chipsec/chipsec/wiki/Configuration-Files)  
+
+[Common Interfaces](https://github.com/chipsec/chipsec/wiki/Common-Interfaces)
+
+[OS Helpers and Drivers](https://github.com/chipsec/chipsec/wiki/OS-Helpers-and-Drivers)
+
+[Utility Commands](https://github.com/chipsec/chipsec/wiki/Utility-Commands)
+
+[Modules: Tests and Tools](https://github.com/chipsec/chipsec/wiki/Modules)
+
 ## Training
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
 
