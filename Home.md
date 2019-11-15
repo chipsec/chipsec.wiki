@@ -41,6 +41,17 @@ CHIPSEC supports Windows, Linux, Mac OS X, DAL and UEFI shell. Circumstances sur
 
 [UEFI Shell Installation](https://github.com/chipsec/chipsec/wiki/Creating-a-Bootable-USB-drive-with-UEFI-Shell)
 
+## Using CHIPSEC
+CHIPSEC should be launched as Administrator/root  
+
+CHIPSEC will automatically attempt to create and start its service, including load its kernel-mode driver.  If CHIPSEC service is already running then it will attempt to connect to the existing service.
+
+Use `--no-driver` command-line option to skip loading the kernel module.  This option will only work for certain commands or modules.
+
+[Command Shell](https://github.com/chipsec/chipsec/wiki/Running-in-Shell)  
+
+[Python Package](https://github.com/chipsec/chipsec/wiki/Running-as-Python-Package)
+
 ## Training
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
 
