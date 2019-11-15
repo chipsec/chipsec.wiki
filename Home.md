@@ -48,9 +48,7 @@ CHIPSEC will automatically attempt to create and start its service, including lo
 
 Use `--no-driver` command-line option to skip loading the kernel module.  This option will only work for certain commands or modules.
 
-[Command Shell](https://github.com/chipsec/chipsec/wiki/Running-in-Shell)  
-
-[Python Package](https://github.com/chipsec/chipsec/wiki/Running-as-Python-Package)
+[Running Chipsec](https://github.com/chipsec/chipsec/wiki/Running-in-Shell)  
 
 ## Training
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
