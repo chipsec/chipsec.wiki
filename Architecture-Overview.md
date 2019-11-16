@@ -34,8 +34,8 @@ Provides a translation layer to convert a common interface to OS specific driver
 ## CHIPSEC_UTIL Program Flow
 1. Select [OS Helpers and Drivers](https://github.com/chipsec/chipsec/wiki/OS-Helpers-and-Drivers)
     1. Load Driver (optional)
-1. Detect Platform
-1. Load Configuration Files
+1. [Detect Platform](https://github.com/chipsec/chipsec/wiki/Platform-Detection)
+1. Load [Configuration Files](https://github.com/chipsec/chipsec/wiki/Configuration-Files)
 1. Load Utility Commands
 1. Run Selected Command
 1. Cleanup
