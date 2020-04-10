@@ -65,7 +65,7 @@ Use `--no-driver` command-line option to skip loading the kernel module.  This o
 [BSidesPDX 2018 Workshop](https://github.com/chipsec/chipsec/wiki/BSidesPDX-2018-Workshop)
 
 ## Community Meetings
-Community meetings are held [quarterly](https://github.com/chipsec/chipsec/wiki/Quarterly-Community-Meetings).
+Community meetings [information and archives](https://github.com/chipsec/chipsec/wiki/Quarterly-Community-Meetings).
 
 ## Future Initiatives
 [Reorganize Module Directory Structure](https://github.com/chipsec/chipsec/wiki/Reorganize-Module-Directory-Structure)
