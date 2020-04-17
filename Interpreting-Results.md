@@ -8,8 +8,8 @@ Currently, the SKIPPED return value is ambiguous. The proposed **new** definitio
 
 | Result  | Meaning  |
 |---|---|
-| PASSED  | We have detected the **mitigation** to a known vulnerability  |
-| FAILED  | We have detected a known **vulnerability**  |
+| PASSED  | A **mitigation** to a known vulnerability has been detected  |
+| FAILED  | A known **vulnerability** has been detected  |
 | WARNING  | We have detected something that could be a vulnerability but **manual analysis is required** to confirm. (Inconclusive)  |
 | SKIPPED_NOT_IMPLEMENTED  | CHIPSEC currently has not implemented support for this test on this platform. |
 | SKIPPED_NOT_APPLICABLE | The issue checked by this module is not applicable to this platform. This result can be ignored. |
