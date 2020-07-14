@@ -2,7 +2,7 @@
 Meeting to discuss updates and take any questions / open items from the community.
 
 ### Next Meeting Date
-**Wednesday, July 22, 2020**
+**Wednesday, July 22, 2020 9am Pacific Time**
 
 <https://meet.google.com/rrc-site-gyc>
 
