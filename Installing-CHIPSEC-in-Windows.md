@@ -48,7 +48,7 @@ Notes
 Method 1:
    - In CMD shell:  
      `shutdown /r /t 0 /o`
-   - Navigate: Troubleshooting > Advanced Settings > Startup Options > Reboot
+   - Navigate: Troubleshooting > Advanced Settings > Startup Settings > Reboot
    - After reset choose F7 "Disable driver signature checks"
 
 Method 2:
