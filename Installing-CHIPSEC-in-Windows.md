@@ -8,7 +8,7 @@ Windows Server 2008, 2012, 2016 x86 and AMD64
 
 ## Install CHIPSEC Dependencies
 
-Python 2.7 or 3.7 or higher (https://www.python.org/downloads/)  
+Python 3.7 or higher (https://www.python.org/downloads/)  
 
     CHIPSEC will be deprecating support for Python2 in June 2020 
 
