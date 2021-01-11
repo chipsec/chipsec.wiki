@@ -15,13 +15,13 @@
 1. Copy the contents of CHIPSEC to the USB drive.
     * The contents of your drive should look like follows:
       - fs0:\
-        - boot\
-          - bootx64.efi
         - efi\
+          - boot\
+            - bootx64.efi
           - StdLib\
-          - lib\
-            - python.27
-            - [lots of python files and directories]
+            - lib\
+              - python.27\
+                - [lots of python files and directories]
           - Tools\
             - Python.efi
         - chipsec\
