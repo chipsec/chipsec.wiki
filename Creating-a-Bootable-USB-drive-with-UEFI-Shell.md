@@ -13,6 +13,21 @@
 1. Extract the contents of `__install__/UEFI/chipsec_uefi_[x64|i586|IA32].zip` to the USB drive, as appropriate.
     * This will create a /efi/Tools directory with Python.efi and /efi/StdLib with subdirectories for dependencies.
 1. Copy the contents of CHIPSEC to the USB drive.
+    * The contents of your drive should look like follows:
+      - fs0:\
+        - efi\
+          - StdLib\
+          - lib\
+            - python.27
+            - [lots of python files and directories]
+          - Tools\
+            - Python.efi
+        - chipsec\
+          - chipsec\
+            - ...
+          - chipsec_main.py
+          - chipsec_util.py
+          - ...
 1. Reboot to the USB drive (this will boot to UEFI shell).
     * You may need to enable booting from USB in BIOS setup.
     * You will need to disable UEFI Secure Boot to boot to the UEFI Shell.
