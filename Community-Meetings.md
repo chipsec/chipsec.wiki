@@ -7,8 +7,11 @@ Meeting to discuss updates and take any questions / open items from the communit
 https://meet.google.com/hta-cqtn-dvy
 
 Join by phone
+
 ‪+1 617-675-4444‬
+
 PIN: ‪425 300 315 0933#‬
+
 [More phone numbers](https://tel.meet/rrc-site-gyc?pin=9086767268128&hs=1)
 
 
