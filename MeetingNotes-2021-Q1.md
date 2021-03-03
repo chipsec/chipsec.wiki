@@ -12,6 +12,7 @@ Notes:
       * **We will modify the README.md to notify users about this convention.**
 * How should we handle signed drivers? bootloaders?
 * Seems confusing to have two twitter accounts for chipsec
-* Created a web-based copy of the docs at chipsec.github.io. Still generated manually for now.
+* Created a web-based copy of the docs at [chipsec.github.io](https://chipsec.github.io). Still generated manually for now.
+  * Will be deprecating wiki pages to move to this
 * Deprecation of python2 impact to UEFI shell version. Looking at python3 and threads. 
 
