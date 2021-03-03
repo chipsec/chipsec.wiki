@@ -2,7 +2,7 @@
 
 Attendees: Intel, Eclypsium
 
-Topics:
+Notes:
 * Welcome and Intros
 * Current Goal: Trying to get stability and address issues
 * Pull Requests looking for input:
