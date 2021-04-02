@@ -1,17 +1,2 @@
-# DAL Windows Installation 
-
-## Prerequisites
-
-Python 3.7 or higher (https://www.python.org/downloads/)  
-
-    CHIPSEC will be deprecating support for Python2 in June 2020 
-
-pywin32: for Windows API support (https://pypi.org/project/pywin32/#files)
-
-Intel System Studio: (https://software.intel.com/en-us/system-studio)
-
-git: open source distributed version control system (https://git-scm.com/)
-
-## Building
-Clone CHIPSEC source  
-    `git clone https://github.com/chipsec/chipsec.git`
+This wiki page has been moved to: https://chipsec.github.io/Install%20in%20DAL%20Win.html
+We will keep this page with the new URL until end of year 2021, consider updating bookmarks if necessary. Thanks!
