@@ -28,36 +28,8 @@ CHIPSEC can run on *Windows*, *Linux*, *Mac OS* and *UEFI shell*. Mac OS support
     3. Due to the nature of access to hardware, if any chipsec module issues incorrect access
     to hardware resources, Operating System can hang or panic.
 
-## Installation
-CHIPSEC supports Windows, Linux, Mac OS X, DAL and UEFI shell. Circumstances surrounding the target platform may change which of these environments is most appropriate. 
-
-[Windows Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Windows)
-
-[DAL Windows Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-DAL-Windows)
-
-[Linux Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-Linux)
-
-[MacOS Installation](https://github.com/chipsec/chipsec/wiki/Installing-CHIPSEC-in-MacOS)
-
-[UEFI Shell Installation](https://github.com/chipsec/chipsec/wiki/Creating-a-Bootable-USB-drive-with-UEFI-Shell)
-
-## Using CHIPSEC
-CHIPSEC should be launched as Administrator/root  
-
-CHIPSEC will automatically attempt to create and start its service, including load its kernel-mode driver.  If CHIPSEC service is already running then it will attempt to connect to the existing service.
-
-Use `--no-driver` command-line option to skip loading the kernel module.  This option will only work for certain commands or modules.
-
-[Running Chipsec](https://github.com/chipsec/chipsec/wiki/Running-in-Shell)  
-
-## Module & Command Development  
-[Architecture Overview](https://github.com/chipsec/chipsec/wiki/Architecture-Overview)  
-
-[Common Interfaces](https://github.com/chipsec/chipsec/wiki/Common-Interfaces)  
-
-[Utility Commands](https://github.com/chipsec/chipsec/wiki/Utility-Commands)  
-
-[Modules: Tests and Tools](https://github.com/chipsec/chipsec/wiki/Modules)
+## Manual is now located at:
+    https://chipsec.github.io/
 
 ## Training
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
