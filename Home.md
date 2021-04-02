@@ -28,8 +28,7 @@ CHIPSEC can run on *Windows*, *Linux*, *Mac OS* and *UEFI shell*. Mac OS support
     3. Due to the nature of access to hardware, if any chipsec module issues incorrect access
     to hardware resources, Operating System can hang or panic.
 
-## Manual is now located at:
-    https://chipsec.github.io/
+## Manual is now located [here](https://chipsec.github.io/)
 
 ## Training
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
