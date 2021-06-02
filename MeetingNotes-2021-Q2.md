@@ -9,4 +9,4 @@ Notes:
  - we have chipsec.org 
    - the 01.org list/link moved to https://lists.01.org/postorius/lists/chipsec.lists.01.org/ (John to edit README) 
    - the google group seems to be configured to deny non-members (John to fix)
-   - redirect users@chipsec.org to the google group chipsec-users@googlegroups.com
+   - redirect users@chipsec.org to the google group chipsec-users@googlegroups.com (unfortunately this didn't work... I'll see what else I can do.)
