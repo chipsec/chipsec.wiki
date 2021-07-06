@@ -36,7 +36,7 @@ CHIPSEC can run on *Windows*, *Linux*, *Mac OS* and *UEFI shell*. Mac OS support
 [BSidesPDX 2018 Workshop](https://github.com/chipsec/chipsec/wiki/BSidesPDX-2018-Workshop)
 
 ## Community Meetings
-Community meetings [information and archives](https://github.com/chipsec/chipsec/wiki/Quarterly-Community-Meetings).
+Community meetings [information and archives](https://github.com/chipsec/chipsec/wiki/Community-Meetings).
 
 ## Future Initiatives
 [Reorganize Module Directory Structure](https://github.com/chipsec/chipsec/wiki/Reorganize-Module-Directory-Structure)
