@@ -4,7 +4,7 @@ Meeting to discuss updates and take any questions / open items from the communit
 ### Next Meeting Date
 **Wednesday, September 1, 2021 9am Pacific Time**
 
-meet.google.com/afp-cmmy-czv
+https://meet.google.com/afp-cmmy-czv
 
 Join by phone
 
