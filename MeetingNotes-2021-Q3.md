@@ -1,3 +1,0 @@
-Attendees: Intel, Eclypsium
-
-Notes:
