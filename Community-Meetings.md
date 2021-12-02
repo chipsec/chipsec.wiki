@@ -3,11 +3,11 @@ Meeting to discuss updates and take any questions / open items from the communit
 
 ## Next Meeting Date
 
-### Wednesday, December 1, 2021; 12pm-1pm ET, 9am-10am PT
+### Wednesday, March 2, 2022; 12pm-1pm ET, 9am-10am PT, 5pm-6pm GMT
 
 CHIPSEC Community Meeting
 
-When: Every 3 months from 12pm to 1pm ET, 9am to 10am PT on the first Wednesday
+When: Every 3 months from 12pm to 1pm ET, 9am to 10am PT, 5pm-6pm GMT on the first Wednesday
 
 Join with Google Meet
 * [meet.google.com/nff-ikhq-vtv](https://meet.google.com/nff-ikhq-vtv?hs=224)
