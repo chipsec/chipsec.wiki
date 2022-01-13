@@ -56,3 +56,9 @@
 ## Optional configuration loading (TODO)
 * There may be instances when custom registers conflict with default registers
 * Would like to add functionality which will allow optional loading of the custom registers for use within chipsec_util 
+
+## Modify compression/decompression algorithms to use python libraries
+* created a tianocompress library for python3
+* brotli is within pip
+* lzma is builtin to python3
+* refactored the code to use hal functionality for compression/decompression
