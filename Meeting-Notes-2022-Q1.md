@@ -8,7 +8,9 @@ Attendees: Intel, Eclypsium, ANSSI
 
 ### Future Work Updates
  - Logging changes planned for next (minor) release (maybe 1.9.0). *NOTE:* Possible deprecation of old logging methods in this upcoming release.
- - Will start a Github Discussion on Linux (Driver) Helper Signing. There are some security issues that anyone signing the driver needs to think through. We'll use that channel to discuss and record.
+ - John will start a Github Discussion on Linux (Driver) Helper Signing. There are some security issues that anyone signing the driver needs to think through. We'll use that channel to discuss and record.
+ - Brent will talk through chipsec 2.0 config changes at next meeting
+ - John will start a Github Discussion on LVFS HSI and possible applications to chipsec.
 
 ### Future Work Planning
 * 1.9.0  - Logging changes
