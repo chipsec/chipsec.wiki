@@ -19,6 +19,8 @@ Join by phone
 
 
 ## Meeting Minutes
+[[Q2 2022|Meeting-Notes-2022-Q2]]
+
 [[Q1 2022|Meeting-Notes-2022-Q1]]
 
 [[Q4 2021|Meeting-Notes-2021-Q4]]
