@@ -43,6 +43,6 @@ Community meetings [information and archives](https://github.com/chipsec/chipsec
 
 ## Platform Security Assessment 
 
-[Platform Firmware Security Assessment with CHIPSEC - CanSecWest 2014](https://cansecwest.com/slides/2014/Platform%20Firmware%20Security%20Assessment%20wCHIPSEC-csw14-final.pdf)
+[Platform Firmware Security Assessment with CHIPSEC - CanSecWest 2014](http://www.c7zero.info/stuff/Platform%20Firmware%20Security%20Assessment%20wCHIPSEC-csw14-final.pdf)
 
 [Vulnerabilities and CHIPSEC Modules](https://github.com/chipsec/chipsec/wiki/Vulnerabilities-and-CHIPSEC-Modules)
