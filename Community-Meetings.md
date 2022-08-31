@@ -3,7 +3,7 @@ Meeting to discuss updates and take any questions / open items from the communit
 
 ## Next Meeting Date
 
-### Wednesday, June 1, 2022; 12pm-1pm ET, 9am-10am PT, 5pm-6pm GMT
+### Wednesday, September 7, 2022; 12pm-1pm ET, 9am-10am PT, 5pm-6pm GMT
 
 CHIPSEC Community Meeting
 
