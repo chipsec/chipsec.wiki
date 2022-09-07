@@ -1,4 +1,4 @@
-Attendee List: John L, Nathaniel M, Brent H, Dan S
+Attendee List: John L, Nathaniel M, Brent H, Dan S, Mickey S
 
 Opens:
   * CHIPSEC workshop at Intel's Innovation conference (Sep 27-28 2022): https://www.intel.com/content/www/us/en/events/on-event-series/innovation.html 
