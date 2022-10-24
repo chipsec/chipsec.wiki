@@ -38,6 +38,14 @@ CHIPSEC can run on *Windows*, *Linux*, *Mac OS* and *UEFI shell*. Mac OS support
 ## Community Meetings
 Community meetings [information and archives](https://github.com/chipsec/chipsec/wiki/Community-Meetings).
 
+## Community Mailing List:
+* Site: https://lists.linux.dev/
+* Name: oe-chipsec
+* List Address: [oe-chipsec@lists.linux.dev](mailto:oe-chipsec@lists.linux.dev)
+* Archive Site: https://lore.kernel.org/oe-chipsec/
+
+If you wish to subscribe, please send an email to: [oe-chipsec+subscribe@lists.linux.dev](mailto:oe-chipsec+subscribe@lists.linux.dev).
+
 ## Future Initiatives
 [Reorganize Module Directory Structure](https://github.com/chipsec/chipsec/wiki/Reorganize-Module-Directory-Structure)
 
