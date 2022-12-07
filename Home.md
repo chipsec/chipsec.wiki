@@ -30,10 +30,15 @@ CHIPSEC can run on *Windows*, *Linux*, *Mac OS* and *UEFI shell*. Mac OS support
     3. Due to the nature of access to hardware, if any chipsec module issues incorrect access
     to hardware resources, Operating System can hang or panic.
 
-## Training
+## Events & Training
+[Intel Innovation 2022 CHIPSEC Lab Session]
+
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
 
 [BSidesPDX 2018 Workshop](https://github.com/chipsec/chipsec/wiki/BSidesPDX-2018-Workshop)
+
+[Platform Firmware Security Assessment with CHIPSEC - CanSecWest 2014](http://www.c7zero.info/stuff/Platform%20Firmware%20Security%20Assessment%20wCHIPSEC-csw14-final.pdf)
+
 
 ## Community Meetings
 Community meetings [information and archives](https://github.com/chipsec/chipsec/wiki/Community-Meetings).
@@ -51,6 +56,5 @@ If you wish to subscribe, please send an email to: [oe-chipsec+subscribe@lists.l
 
 ## Platform Security Assessment 
 
-[Platform Firmware Security Assessment with CHIPSEC - CanSecWest 2014](http://www.c7zero.info/stuff/Platform%20Firmware%20Security%20Assessment%20wCHIPSEC-csw14-final.pdf)
 
 [Vulnerabilities and CHIPSEC Modules](https://github.com/chipsec/chipsec/wiki/Vulnerabilities-and-CHIPSEC-Modules)
