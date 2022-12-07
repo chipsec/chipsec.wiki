@@ -31,7 +31,7 @@ CHIPSEC can run on *Windows*, *Linux*, *Mac OS* and *UEFI shell*. Mac OS support
     to hardware resources, Operating System can hang or panic.
 
 ## Events & Training
-[Intel Innovation 2022 CHIPSEC Lab Session]
+[[Intel Innovation 2022 CHIPSEC Lab Session]]
 
 [Creating CHIPSEC Modules & Commands](files/training/OSFC_2018_CHIPSEC_Workshop.pdf)
 
