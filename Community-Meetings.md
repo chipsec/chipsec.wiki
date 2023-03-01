@@ -3,18 +3,15 @@ Meeting to discuss updates and take any questions / open items from the communit
 
 ## Next Meeting Date
 
-### Wednesday, March 1, 2023; 12pm-1pm ET, 9am-10am PT, 5pm-6pm GMT
-
 CHIPSEC Community Meeting
 
 When: Every 3 months from 12pm to 1pm ET, 9am to 10am PT, 5pm-6pm GMT on the first Wednesday
 
-Join with Google Meet
-* [meet.google.com/nff-ikhq-vtv](https://meet.google.com/nff-ikhq-vtv?hs=224)
+[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTE1YjkzMGItNDdlZS00ZGRjLTlmYzItYjBlOTZhNzQ3ZGI0%40thread.v2/0?context=%7b%22Tid%22%3a%2228f81123-f152-44a4-bc13-9c15812fbefd%22%2c%22Oid%22%3a%22a88fde41-95fd-45b6-81d7-33b2351c9f09%22%7d)
 
-Join by phone
-* (US) +1 218-481-1526 (PIN: 242123523)
-* [More phone numbers](https://tel.meet/nff-ikhq-vtv?pin=5938451378558&hs=0)
+Meeting ID: 275 930 721 054 
+Passcode: LCyVVD
+
 
 
 
