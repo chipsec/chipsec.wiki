@@ -13,4 +13,4 @@
 # Other Topics
 * We should add testing of `-n` for no-driver decode of spi images
 * Check on need for other platform support (AMD, ARM, etc)
-* We be moving the regular meeting to discord events. The next one is Dec 6: https://discord.gg/WVSur8TC?event=1149022434448637962
+* We be moving the regular meeting to discord events. The next one is Dec 6 in the lounge voice channel on Discord: https://discord.com/channels/915666387916193832/915666388511776807
