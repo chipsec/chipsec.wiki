@@ -7,11 +7,7 @@ CHIPSEC Community Meeting
 
 When: Every 3 months from 12pm to 1pm ET, 9am to 10am PT, 5pm-6pm GMT on the first Wednesday
 
-[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTE1YjkzMGItNDdlZS00ZGRjLTlmYzItYjBlOTZhNzQ3ZGI0%40thread.v2/0?context=%7b%22Tid%22%3a%2228f81123-f152-44a4-bc13-9c15812fbefd%22%2c%22Oid%22%3a%22a88fde41-95fd-45b6-81d7-33b2351c9f09%22%7d)
-
-Meeting ID: 275 930 721 054 
-Passcode: LCyVVD
-
+Where: Discord Lounge channel for CHIPSEC https://discord.com/channels/915666387916193832/915666388511776807
 
 
 
