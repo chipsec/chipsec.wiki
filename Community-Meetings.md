@@ -16,6 +16,8 @@ Passcode: LCyVVD
 
 
 ## Meeting Minutes
+[[Q3 2023|Meeting-Notes-2023-Q3]]
+
 [[Q2 2023|Meeting-Notes-2023-Q2]]
 
 [[Q1 2023|Meeting-Notes-2023-Q1]]
