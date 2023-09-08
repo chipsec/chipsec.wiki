@@ -5,7 +5,7 @@ Meeting to discuss updates and take any questions / open items from the communit
 
 CHIPSEC Community Meeting
 
-When: Every 3 months from 12pm to 1pm ET, 9am to 10am PT, 5pm-6pm GMT on the first Wednesday
+When: Every 3 months from 12pm to 1pm ET, 9am to 10am PT, 5pm-6pm GMT (Dec/Mar) 4pm-6pm GMT (Jun/Sep) on the first Wednesday
 
 Where: Discord Lounge channel for CHIPSEC https://discord.com/channels/915666387916193832/915666388511776807
 
