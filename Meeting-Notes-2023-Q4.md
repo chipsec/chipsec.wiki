@@ -22,3 +22,4 @@
 
 ## Up Next
 * focus on resolving open issues 
+* Next community meeting on discord Mar 6, 2024
