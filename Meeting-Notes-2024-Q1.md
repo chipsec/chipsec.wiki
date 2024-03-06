@@ -30,4 +30,5 @@
   * Bluesky: @chipsec.bsky.social
   * GitHub: https://github.com/chipsec/chipsec 
 
-* Next community meeting on Discord June 5, 2024
+* Next community meeting on Discord June 5, 2024 
+  * https://discord.gg/uscKSQKr?event=1214968852593770496
