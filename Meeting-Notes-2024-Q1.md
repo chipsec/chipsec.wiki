@@ -16,7 +16,7 @@
 * Bug Burn (Target to close ~30 bugs over the next few months)
 * ACPI Filter driver in windows
 * Configuration Updates to be more modular
-* * Plan to have a one off meeting to discuss configuration changes once a plan is in place
+  * Plan to have a one off meeting to discuss configuration changes once a plan is in place
 * Refactoring the `chipsec/chipset.py`
 
 ## Return Codes
@@ -26,8 +26,8 @@
 * If you want to reach out to the Intel Chipsec team, feel free to email us at chipsec@intel.com
 * If you have general questions Discord is a great place
 * Social media: 
-* * X (Twitter): @CHIPSEC, @chipsec_R (release notifications)
-* * Bluesky: @chipsec.bsky.social
-* * GitHub: https://github.com/chipsec/chipsec 
+  * X (Twitter): @CHIPSEC, @chipsec_R (release notifications)
+  * Bluesky: @chipsec.bsky.social
+  * GitHub: https://github.com/chipsec/chipsec 
 
 * Next community meeting on Discord June 5, 2024
