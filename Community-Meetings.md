@@ -12,6 +12,8 @@ Where: Discord Lounge channel for CHIPSEC https://discord.com/channels/915666387
 
 
 ## Meeting Minutes
+[[Q1 2024|Meeting-Notes-2024-Q1]]
+
 [[Q4 2023|Meeting-Notes-2023-Q4]]
 
 [[Q3 2023|Meeting-Notes-2023-Q3]]
