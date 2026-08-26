@@ -44,9 +44,9 @@ Where: Discord Lounge channel for CHIPSEC https://discord.com/channels/915666387
 
 [[Q3 2020|Community-Meeting-Notes#2020-Q3]]
 
-[Q4 2019](https://docs.google.com/document/d/1_zRgjhcvD5opBKvR5CIIY89RyNe0ef1DIe_74Wlfanw/edit?usp=sharing)
-  
-[Q3 2019](https://docs.google.com/document/d/1y77theqF1BQkV3KIXShLkKXNeuf-w0hIapyQANMMjKU/edit)  
+[Q4 2019](https://docs.google.com/document/d/1_zRgjhcvD5opBKvR5CIIY89RyNe0ef1DIe_74Wlfanw/edit?usp=sharing) (⛓️‍💥)
+
+[Q3 2019](https://docs.google.com/document/d/1y77theqF1BQkV3KIXShLkKXNeuf-w0hIapyQANMMjKU/edit) (⛓️‍💥)
 
 [[Q4 2018|Community-Meeting-Notes#2018-Q4]] [gdoc](https://docs.google.com/document/d/1vQLnvHTfoh2Z8__9mC_D0k3beb9NWnyR9c_AEXxPmNE/edit?ts=5bec7afe)  
 
