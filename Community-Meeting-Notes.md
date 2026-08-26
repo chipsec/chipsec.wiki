@@ -449,8 +449,6 @@ Attendees: Intel, Eclypsium
 # 2021 Q1
 Mar 3, 2021
 
-# Community Meeting - Wednesday, March 3, 2021 9AM PT
-
 Attendees: Intel, Eclypsium
 
 ## Notes:
