@@ -9,40 +9,42 @@ When: Every 3 months from 12pm to 1pm ET, 9am to 10am PT, 5pm-6pm GMT (Dec/Mar) 
 
 Where: Discord Lounge channel for CHIPSEC https://discord.com/channels/915666387916193832/915666388511776807
 
-
+Community-Meeting-Notes#2025-q3
 
 ## Meeting Minutes
-[[Q1 2025|Meeting-Notes-2025-Q1]]
+[[Q3 2025|Community-Meeting-Notes#2025-q3]]
 
-[[Q2 2024|Meeting-Notes-2024-Q2]]
+[[Q1 2025|Community-Meeting-Notes#2025-q1]]
 
-[[Q1 2024|Meeting-Notes-2024-Q1]]
+[[Q2 2024|Community-Meeting-Notes#2024-Q2]]
 
-[[Q4 2023|Meeting-Notes-2023-Q4]]
+[[Q1 2024|Community-Meeting-Notes#2024-Q1]]
 
-[[Q3 2023|Meeting-Notes-2023-Q3]]
+[[Q4 2023|Community-Meeting-Notes#2023-Q4]]
 
-[[Q2 2023|Meeting-Notes-2023-Q2]]
+[[Q3 2023|Community-Meeting-Notes#2023-Q3]]
 
-[[Q1 2023|Meeting-Notes-2023-Q1]]
+[[Q2 2023|Community-Meeting-Notes#2023-Q2]]
 
-[[Q4 2022|Meeting-Notes-2022-Q4]]
+[[Q1 2023|Community-Meeting-Notes#2023-Q1]]
 
-[[Q3 2022|Meeting-Notes-2022-Q3]]
+[[Q4 2022|Community-Meeting-Notes#2022-Q4]]
 
-[[Q2 2022|Meeting-Notes-2022-Q2]]
+[[Q3 2022|Community-Meeting-Notes#2022-Q3]]
 
-[[Q1 2022|Meeting-Notes-2022-Q1]]
+[[Q2 2022|Community-Meeting-Notes#2022-Q2]]
 
-[[Q4 2021|Meeting-Notes-2021-Q4]]
+[[Q1 2022|Community-Meeting-Notes#2022-Q1]]
 
-[[Q3 2021|Meeting-Notes-2021-Q3]]
+[[Q4 2021|Community-Meeting-Notes#2021-Q4]]
 
-[[Q2 2021|MeetingNotes-2021-Q2]]
+[[Q3 2021|Community-Meeting-Notes#2021-Q3]]
 
-[[Q1 2021|MeetingNotes-2021-Q1]]
+[[Q2 2021|Community-Meeting-Notes#2021-Q2]]
 
-[[Q3 2020|MeetingNotes-2020-Q3]]
+[[Q1 2021|Community-Meeting-Notes#2021-Q1]]
+
+[[Q3 2020|Community-Meeting-Notes#2020-Q3]]
 
 [Q4 2019](https://docs.google.com/document/d/1_zRgjhcvD5opBKvR5CIIY89RyNe0ef1DIe_74Wlfanw/edit?usp=sharing)
   
