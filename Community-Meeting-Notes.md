@@ -3,7 +3,7 @@ Sep 3, 2025
 
 Attendees: Intel, Dell
 
-## Notes:
+Notes:
 
  * Chipsec 2 release candidate 3 release: https://github.com/chipsec/chipsec/releases/tag/2.0.0-rc3
    * Please let us know if you have any questions, comments or suggestions!
@@ -16,11 +16,9 @@ Mar 5, 2025
 * This meeting is being recorded. Please keep your mic on mute unless you are talking.
 * Recordings of community meetings can be found on YouTube: https://www.youtube.com/@CHIPSEC-OSS/videos
 
-## CHIPSEC 2
-
-See [[CHIPSEC 2.0.0]]
-
-Branch is here:  https://github.com/chipsec/chipsec/tree/dev/chipsec2
+CHIPSEC 2:
+* See [[CHIPSEC 2.0.0]]
+* Branch is here:  https://github.com/chipsec/chipsec/tree/dev/chipsec2
 
 Highlights include:
 * new config
@@ -34,20 +32,16 @@ Goal to finalize by end of month.
 
 Request to the community: Please try out chipsec 2.0 and give feedback! 
 
-## Bootable Linux Image
-
+Bootable Linux Image
 * using mkosi with a Fedora image
 * https://github.com/chipsec/chipsec/tree/main/live_image
 
-## Questions
+Questions
 
-### What is the minimum set of calls needed for a windows driver?
-
-abc os helper has a stub for all functions, but doesn't say which is needed
-
-pci read/write needed for identification of platform - in chipsec2 cpuid will be required
-
-you can have one big helper that calls different drivers as needed
+* What is the minimum set of calls needed for a windows driver?
+  * abc os helper has a stub for all functions, but doesn't say which is needed
+  * pci read/write needed for identification of platform - in chipsec2 cpuid will be required
+  * you can have one big helper that calls different drivers as needed
 
 
 
@@ -56,19 +50,19 @@ Dec 4, 2024
 
 Attendees: Intel, Eclypsium
 
-## Chipsec 2: https://github.com/chipsec/chipsec/wiki/CHIPSEC-2.0.0 
+Chipsec 2: https://github.com/chipsec/chipsec/wiki/CHIPSEC-2.0.0 
  * If an IP is defined with a vid/did does it get pulled in automatically? WIP
 
-## Any suggestions for what should be in plan for 2025?
+Any suggestions for what should be in plan for 2025?
  * Please send suggestions or requests either to us directly at chipsec@intel.com or you can submit an issue here on GitHub. 
 
 ***
 
 _Discussed after the recording ended_
-## Linux Live image for chipsec is in the works. 
- * Targeting an Arch live image. 
- * This will have all pre-requisites to run chipsec inside the live image, so you can boot and run directly.
- * This is planned to be a better alternative to the shell.
+* Linux Live image for chipsec is in the works. 
+  * Targeting an Arch live image. 
+  * This will have all pre-requisites to run chipsec inside the live image, so you can boot and run directly.
+  * This is planned to be a better alternative to the shell.
 
 # 2024 Q2
 Jun 5, 2024
@@ -76,23 +70,23 @@ Jun 5, 2024
 * This meeting is being recorded. Please keep your mic on mute unless you are talking.
 * Recordings of community meetings can be found on YouTube: https://www.youtube.com/@CHIPSEC-OSS/videos
 
-## decode image testing (Eclypsium)
+decode image testing (Eclypsium)
 * start in the private repo and then an official pull request
 
-## Scanning for SMIs using timing - https://github.com/chipsec/chipsec/pull/2141
+Scanning for SMIs using timing - https://github.com/chipsec/chipsec/pull/2141
 
-## ACPI filter driver for windows not necessary
+ACPI filter driver for windows not necessary
 * use OS native commands first and then do memory scrubbing
 
-## EFI Shell moved to release only (not part of code repo)
+EFI Shell moved to release only (not part of code repo)
 
-## PoC for configuration changes (port from ChipsecExperimental repo)
+PoC for configuration changes (port from ChipsecExperimental repo)
 
-## Jasper Lake support missing
+Jasper Lake support missing
 * Are there other missing Atom platforms?
 * interesting test is to try this on Jasper Lake with `-p GML` (partially working)
 
-## still would be nice to have some kind of signed driver 
+Still would be nice to have some kind of signed driver 
 * goal is to be more productized and usable
 * needs a set of specified use cases that give useful info but block malicious use
    * something that you can run without a reboot (but still have some safeguards)
@@ -101,7 +95,7 @@ Jun 5, 2024
 * maybe we can create a Microsoft test-signed driver
 * maybe we can get our own shim (maybe we support our own minimal linux iso)
 
-## wiki and docs refer to "Intel System Studio" for the system debugger (DAL) support
+Wiki and docs refer to "Intel System Studio" for the system debugger (DAL) support
 * now called Intel Bringup Toolkit (part of OneAPI) and not publicly available
 
 # 2024 Q1
@@ -110,28 +104,29 @@ Mar 6, 2024
 * This meeting is being recorded. Please keep your mic on mute unless you are talking.
 * Recordings of community meetings can be found on YouTube: https://www.youtube.com/@CHIPSEC-OSS/videos
 
-## Agenda
+Agenda
 * Road map?
 * 10 Year anniversary! March 12(?) from CanSecWest 2014 🎉
 
-## Release Highlights
+Release Highlights
 * Remove unused functions from logger (`_write_log` and `_save_to_log_file`)
 * Finished adding Return Code support
 * Updated the variable list in `access_uefisepc` to align with the Variables defined in the UEFI Specification v2.10
 * Added Documentation for the Windows PCI Filter Driver
 * New `options.py` file that allows you to define variables in the `chipsec/options/cmd_options.ini` file and use them in the framework
 
-## Road Map items (~through Q2)
+Road Map items (~through Q2)
 * Bug Burn (Target to close ~30 bugs over the next few months)
 * ACPI Filter driver in windows
 * Configuration Updates to be more modular
   * Plan to have a one off meeting to discuss configuration changes once a plan is in place
 * Refactoring the `chipsec/chipset.py`
 
-## Return Codes
+Return Codes
 * Run chipsec_main.py with `-rc`. Please provide feedback on this, particularly if you run in an automated environment!
 
-## Contact
+
+Contact
 * If you want to reach out to the Intel Chipsec team, feel free to email us at chipsec@intel.com
 * If you have general questions Discord is a great place
 * Social media: 
@@ -145,19 +140,19 @@ Mar 6, 2024
 # 2023 Q4
 Dec 6, 2023
 
-## Release
+Release
 * Will do one more release (merging Nov/Dec releases into one) target approx 12/12
 * The -m command to run a module was case sensitive and now will not be (ease of use)
 
-## PR1796 Non-UEFI Section Data and issue #1790
+PR1796 Non-UEFI Section Data and issue #1790
 * still work in process
 
-## Drafting a module like decode but filtering by module type 
+Drafting a module like decode but filtering by module type 
 * maybe make this a util command under uefi
 * eg. show all the SMM modules
 * Question about creating a new entry point (like chipsec_util) for things that would never touch the live system (eg. parsing a spi image file). If one wanted to make that proposal, one would collect the related functions together and propose that new entry point so we can review.
 
-## Return Codes
+Return Codes
 * includes an ID for the module 
 * added a tool to generate IDs based on a hash on the name of the module
 * does not automatically detect duplicate module names
@@ -165,7 +160,7 @@ Dec 6, 2023
 * Partly done now; the next release will complete this
 * This is used when you pass -rc in order to make the transition smooth
 
-## Up Next
+Up Next
 * focus on resolving open issues 
 * Next community meeting on discord Mar 6, 2024
 
@@ -173,18 +168,18 @@ Dec 6, 2023
 # 2023 Q3
 Sep 6, 2023
 
-## Agenda
+Agenda
 
-### Licensing
+Licensing
 * Originally GPL to avoid enabling competing products
 * No objections to changing as long as someone leads the effort (which would be significant to get concurrence from contributors and delineate a full release under the new license)
 
-### Latest release
+Latest release
 * 1.12 updates how configurations are loaded to align with experimental repo
 * Continuing to look at better options to create configurations going forward (still a manual process)
 * Python changes - Because of EFI shell, we've been on Python 3.6. With Python 3.12, Python will deprecate the setup tools build. Changes are already made and will **force users to use Python 3.7 or newer when running under Windows/Linux**. You will also need setuptools version > 62.0.0 (`pip install --upgrade setuptools`). This change is included in [Release 1.12.1](https://github.com/chipsec/chipsec/releases/tag/1.12.1)
 
-## Other Topics
+Other Topics
 * We should add testing of `-n` for no-driver decode of spi images
 * Check on need for other platform support (AMD, ARM, etc)
 * We be moving the regular meeting to discord events. The next one is Dec 6 in the lounge voice channel on Discord: https://discord.com/channels/915666387916193832/915666388511776807
@@ -194,62 +189,53 @@ Sep 6, 2023
 # 2023 Q2
 Jun 8, 2023
 
-## Release
+Release
  * Some helper refactoring
  * Deprecated exe and OSX support and file helper
  * Upstreamed python 3.6.8 to edk2. Still compile and include in releases.
 
-## Future plans
+Future plans
  * Expose more of the internal error messages
  * Review the experimental repository for possible upstreaming
 
-## Other Topics
-
-Can I run chipsec without a driver? Nathaniel has a PR for this.
- * What happens when functionality is not supported without a driver? Does it tell you that it isn’t supported? There is a NotImplemented error that gets thrown. Look at PR#1838
-
-What about multiple drivers to cover all the areas?
-Not looking at this yet. Looking at “swapping” drivers. In your module, you could load one, try it, and load another.
-
-Using the github discussions area as the central hub for announcements and other discussion. 
-
-Request to change spi image parsing. In 1796, trying to modify and come up with a solution. Share any spi images that should get automatically tested in github.com/chipsec/spi-images. John will add Eclypsium team to help add images. 
+Other Topics:
+* Can I run chipsec without a driver? Nathaniel has a PR for this.
+  * What happens when functionality is not supported without a driver? Does it tell you that it isn’t supported? There is a NotImplemented error that gets thrown. Look at PR#1838
+* What about multiple drivers to cover all the areas?
+  * Not looking at this yet. Looking at “swapping” drivers. In your module, you could load one, try it, and load another.
+* Using the github discussions area as the central hub for announcements and other discussion. 
+* Request to change spi image parsing. In 1796, trying to modify and come up with a solution. Share any spi images that should get automatically tested in github.com/chipsec/spi-images. John will add Eclypsium team to help add images. 
 
 
 # 2023 Q1
 Mar 1, 2023
 
-New chipsec release today or tomorrow.
+* New chipsec release today or tomorrow.
 
-	Discussing new features. 
+* Discussing new features. 
+  * PR 1686: Updating third party tool in requirements.txt.
+    * Create automated tests for PR
+    * Check if existing github flow ci job.
+    * We should include automated tests.
+* Discuss about creating a chipsec tool repository for separate tools or keep in repo
+  * Include tiano compress in python?
+  * License issue of third-party.
+  * Maybe use git submodules.
 
-	
+* General improvements: type hints, prints. Logging changes, return codes, remove deprecated functions, api updates.
+  * Two discussions:
+    * Addition of return codes:[ https://github.com/chipsec/chipsec/discussions/1642](https://github.com/chipsec/chipsec/discussions/1642)
+    * Remove deprecated logging functions:[ https://github.com/chipsec/chipsec/discussions/1589](https://github.com/chipsec/chipsec/discussions/1589)
 
-PR 1686: Updating third party tool in requirements.txt.
-	Create automated tests for PR
-		Check if existing github flow ci job.
-		We should include automated tests.
+* Chipsec executable support (dxe executable) apparently brings problems, and is proposed to be removed. Check with Jesse and Mickey whether they still use it. Or anyone else.
+  * Created discussion in https://github.com/chipsec/chipsec/discussions/1705 
 
+* Intel innovation team: Chipsec experimental https://github.com/chipsec/ChipsecExperimental  created for innovation.
+  * There are different branches in general the changes for config parsing. (ideas discussed in https://github.com/chipsec/chipsec/wiki/CHIPSEC-2.0.0) 
+  * Applying new ideas and rebased from newer chipsec. Idea is to keep discussion and tests in this repository.
 
-	Discuss about creating a chipsec tool repository for separate tools or keep in repo
-		Include tiano compress in python?
-		License issue of third-party.
-Maybe use git submodules.
-
-General improvements: type hints, prints. Logging changes, return codes, remove deprecated functions, api updates.
-	Two discussions:
-		Addition of return codes:[ https://github.com/chipsec/chipsec/discussions/1642](https://github.com/chipsec/chipsec/discussions/1642)
-Remove deprecated logging functions:[ https://github.com/chipsec/chipsec/discussions/1589](https://github.com/chipsec/chipsec/discussions/1589)
-
-Chipsec executable support (dxe executable) apparently brings problems, and is proposed to be removed. Check with Jesse and Mickey whether they still use it. Or anyone else.
-Created discussion in https://github.com/chipsec/chipsec/discussions/1705 
-
-Intel innovation team: Chipsec experimental https://github.com/chipsec/ChipsecExperimental  created for innovation.
-	There are different branches in general the changes for config parsing. (ideas discussed in https://github.com/chipsec/chipsec/wiki/CHIPSEC-2.0.0) 
-	Applying new ideas and rebased from newer chipsec. Idea is to keep discussion and tests in this repository.
-
-Chipsec doesn’t support compression scheme lzma f86  useful to extract or parse uefi images.  Used in HPE images. Is supported in UEFI Tool.  it  is defined guid  in edk2 https://edk2-docs.gitbook.io/edk-ii-build-specification/5_meta-data_file_specifications/52_tools_def_txt
-Sample from UEFI Tool: https://github.com/LongSoft/UEFITool/issues/197
+* Chipsec doesn’t support compression scheme lzma f86  useful to extract or parse uefi images.  Used in HPE images. Is supported in UEFI Tool.  it  is defined guid  in edk2 https://edk2-docs.gitbook.io/edk-ii-build-specification/5_meta-data_file_specifications/52_tools_def_txt
+  * Sample from UEFI Tool: https://github.com/LongSoft/UEFITool/issues/197
 
 Better to use Microsoft Teams for the meeting next time.
 
@@ -258,51 +244,45 @@ Dec 7, 2022
 
 Attendees: intel, eclypsium
 
-## Agenda
+Agenda
  - Intel Innovation followup
  - ChipsecExperimental
  - PR-1604 accepted changes class functionality
 
-## Intel Innovation CHIPSEC Event
- - Brent will post info on a wiki page under "Events & Training" here: https://github.com/chipsec/chipsec/wiki
+Intel Innovation CHIPSEC Event
+* Brent will post info on a wiki page under "Events & Training" here: https://github.com/chipsec/chipsec/wiki
 
-### ChipsecExperimental
- - Code from Intel Innovation 2022 available in the "innovation2022" branch in https://github.com/chipsec/chipsecexperimental
- - Maintainers can put experimental prototypes there for discussion there without leaving PRs open forever
+* ChipsecExperimental
+  - Code from Intel Innovation 2022 available in the "innovation2022" branch in https://github.com/chipsec/chipsecexperimental
+  - Maintainers can put experimental prototypes there for discussion there without leaving PRs open forever
 
-### PR-1604
- - changed args to chipsec_main and chipsec_util classes so that external calls from python will break
- - we did not do a "deprecated" phase for this
- - will be released in the next minor release (1.10.0) next week
- - will add a release note informing users of potential breaking change for external callers (these should only happen in major or minor releases - not patch releases)
-
-
+* PR-1604
+  - changed args to chipsec_main and chipsec_util classes so that external calls from python will break
+  - we did not do a "deprecated" phase for this
+  - will be released in the next minor release (1.10.0) next week
+  - will add a release note informing users of potential breaking change for external callers (these should only happen in major or minor releases - not patch releases)
 
 # 2022 Q3
 Sep 7, 2022
 
 Attendee List: John L, Nathaniel M, Brent H, Dan S, Mickey S
 
-## Opens:
-  * CHIPSEC workshop at Intel's Innovation conference (Sep 27-28 2022): https://www.intel.com/content/www/us/en/events/on-event-series/innovation.html 
-  * Presentation on CHIPSEC in UEFI Shell using Python3: https://uefi.org/node/4310 
-  * SPI images for decode testing in the private repo
-  * Github actions already compiles the drivers for testing purposes. We should be able to integrate these into a release package. Until then, Mickey it copying them here https://github.com/HackingThings/chipsec_drivers
-  * LGTM is going EOL. Git Actions should replace this.
-  * **lists.01.org is going EOL in the next week or two. Planned to be transferred to the Linux Foundation.**
-  * Last release updated Windows driver to avoid deprecated call. New code will not compile in old WDK. Could be updated to check version.
-  * ACPI tables issue(s) - look at https://acpica.org/source 
-
-
-
-
+Opens:
+* CHIPSEC workshop at Intel's Innovation conference (Sep 27-28 2022): https://www.intel.com/content/www/us/en/events/on-event-series/innovation.html 
+* Presentation on CHIPSEC in UEFI Shell using Python3: https://uefi.org/node/4310 
+* SPI images for decode testing in the private repo
+* Github actions already compiles the drivers for testing purposes. We should be able to integrate these into a release package. Until then, Mickey it copying them here https://github.com/HackingThings/chipsec_drivers
+* LGTM is going EOL. Git Actions should replace this.
+* **lists.01.org is going EOL in the next week or two. Planned to be transferred to the Linux Foundation.**
+* Last release updated Windows driver to avoid deprecated call. New code will not compile in old WDK. Could be updated to check version.
+* ACPI tables issue(s) - look at https://acpica.org/source 
 
 # 2022 Q2
 Jun 1, 2022
 
 Attendee List: John L, Dan S, Mickey S, Kevin D, Aaron F, Brent H
 
-## Opens:
+Opens:
 * Open REQ for Intel team
   * https://jobs.intel.com/ShowJob/Id/3423985/Cloud-Software-Development-Engineer
 * Update on release schedule
@@ -334,26 +314,26 @@ Mar 2, 2022
 
 Attendees: Intel, Eclypsium, ANSSI
 
-## Agenda Topics 
-### Updates
- - 1.8.2 is released with multi-bus updates, txt utility
- - AMD support work still in progress
- - Still working on some UEFI shell issue(s) related to PR #1394. Would be interested in more testing on newer platforms. Just create a new EFI folder and use the branch.
+Agenda Topics 
+* Updates
+  - 1.8.2 is released with multi-bus updates, txt utility
+  - AMD support work still in progress
+  - Still working on some UEFI shell issue(s) related to PR #1394. Would be interested in more testing on newer platforms. Just create a new EFI folder and use the branch.
 
-### Future Work Updates
- - Logging changes planned for next (minor) release (maybe 1.9.0). *NOTE:* Possible deprecation of old logging methods in this upcoming release.
- - John will start a Github Discussion on [Linux Driver (Helper) Signing](https://github.com/chipsec/chipsec/discussions/1399). There are some security issues that anyone signing the driver needs to think through. We'll use that channel to discuss and record.
- - Brent will talk through chipsec 2.0 config changes at next meeting
- - John will start a Github Discussion on [LVFS HSI and possible applications to chipsec](https://github.com/chipsec/chipsec/discussions/1400).
+* Future Work Updates
+  - Logging changes planned for next (minor) release (maybe 1.9.0). *NOTE:* Possible deprecation of old logging methods in this upcoming release.
+  - John will start a Github Discussion on [Linux Driver (Helper) Signing](https://github.com/chipsec/chipsec/discussions/1399). There are some security issues that anyone signing the driver needs to think through. We'll use that channel to discuss and record.
+  - Brent will talk through chipsec 2.0 config changes at next meeting
+  - John will start a Github Discussion on [LVFS HSI and possible applications to chipsec](https://github.com/chipsec/chipsec/discussions/1400).
 
-### Future Work Planning
+Future Work Planning
 * 1.9.0  - Logging changes
 * 1.10.0 - Linux helper, Register Error/checking updates
 * 1.11.0 - Multi-bus changes/updates
 * 1.12.0 - Optional config loading
 * 1.??.0 - Tentative Library and HAL changes (TBD)
 
-### GUI 
+GUI 
 * Local run and Log parsing & display. Looking to improve ease of use.
 * Using tkinter
 * need to look at https://github.com/chipsec/chipsec/tree/main/chipsec_tools/log_parser 
@@ -364,30 +344,30 @@ Dec 1, 2021
 
 Attendees: Intel, Eclypsium, ANSSI, Stryker, HPE, BCBS
 
-ANSSI is interested in adding AMD support. Added pull requests. (And everyone is excited!)
+* ANSSI is interested in adding AMD support. Added pull requests. (And everyone is excited!)
 
-Rhette is interested in ARM32 in addition to existing CHIPSEC stuff, because of IOT stuff. 
+* Rhette is interested in ARM32 in addition to existing CHIPSEC stuff, because of IOT stuff. 
 
-Arun doing open firmware (openBMC, linuxboot, OSFCI).
+* Arun doing open firmware (openBMC, linuxboot, OSFCI).
 
-## Agenda
+Agenda
  - Roadmap Questions
  - Testing CHIPSEC
  - Communication Channels (github, slack, discord?)
 
-## Release
+Release
  - We try to keep a monthly cadence. The next one is coming with AMD changes needed to support. Gabriel will take point on AMD support and vulnerability questions.
  - Release planned for end of next week
  - After the release, the default branch name will change to "main".
 
-## Python Support
+Python Support
  - There was effort to publish 3.6.8 for EDK2 libc. That should make it into the upcoming release.
 
-## Result Verbosity
+Result Verbosity
  - We get questions like "This fails. What should I do next?" Aaron/Sara have an effort to improve the language in tests and manual. 
  - The manual will update as part of the release build and the github pages site (chipsec.org) will update. 
 
-## Long term question: CHIPSEC 2.0
+Long term question: CHIPSEC 2.0
  - There's a new branch!
  - Looking at updating the configuration to be by IP rather than by platform. 
  - Will handle multi-bus support.
@@ -396,7 +376,7 @@ Arun doing open firmware (openBMC, linuxboot, OSFCI).
  - Looking at consistent and streamlining the logging
  - Will we continue to support 1.x after we release 2.0?
 
-## AMD Support
+AMD Support
  - Will discuss how to express split-BAR in the XML config
  - Switching to Python3. Would like to add static analysis.
 
@@ -405,7 +385,7 @@ Sep 1, 2021
 
 Attendees: Intel, Eclypsium
 
-## Notes:
+Notes:
 * Expand membership list to invite others as contributors. 
   * Three levels: Admin, maintainers, contributors. How should we add new contributors?
   * John to take point in nomination process for adding users to contribution team, Nathaniel to post initial names to nominate. 
@@ -435,7 +415,7 @@ Jun 2, 2021
 
 Attendees: Intel, Eclypsium
 
-## Notes:
+Notes:
  - Considered enabling the discussion board, but decided we have enough channels already.
  - Working on multi-bus support
  - Requests are mostly for other architecture (AMD + ARM) support. One asking for boothole coverage.
@@ -451,7 +431,7 @@ Mar 3, 2021
 
 Attendees: Intel, Eclypsium
 
-## Notes:
+Notes:
 * Welcome and Intros
 * Current Goal: Trying to get stability and address issues
 * Pull Requests looking for input:
@@ -470,11 +450,11 @@ Jul 22, 2020
 
 Attendees: Intel, Eclypsium, Lenovo, Linux Foundation
 
-## Future Meetings:
+Future Meetings:
 * Review previous meeting notes
 * Meeting Cadence? We'll try to set these up monthly. Is this time friendly? Please email the list with alternative options.
 
-## Topics:
+Topics:
 * Current usage, attention, and goals?
   * Eclypsium: mostly paying attention to image parsing
   * Intel: mostly paying attention to maintenance and platform support/validation
@@ -515,14 +495,12 @@ Organizations Attending:
 * Healthcare
 
 
-## Erik to draft Contribution Guidelines on wiki.
+Erik to draft Contribution Guidelines on wiki.
 * Time for reviews
 * 2 Approvals
 * Shouldn’t break (Travis CI, etc)
 
-
-
-## Current Focus Areas and Future Roadmap
+Current Focus Areas and Future Roadmap
 * Eclypsium
   * New Vulnerabilities & Visibility
     * Eg. Devices
@@ -570,11 +548,7 @@ Organizations Attending:
 
 
 
-## Intel Open
-Trying to check that we have tests for publicly known issues. If you find something we missed, email list or [chipsec@intel.com](mailto:chipsec@intel.com) 
-
-
-Chipsec-dev mailing list - epic fail by John. Erik will save us.
-
-
-John - Schedule this meeting Quarterly.
+Opens:
+* Intel trying to check that we have tests for publicly known issues. If you find something we missed, email list or [chipsec@intel.com](mailto:chipsec@intel.com) 
+* Chipsec-dev mailing list - epic fail by John. Erik will save us.
+* John - Schedule this meeting Quarterly.
